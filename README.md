@@ -4,16 +4,23 @@
 
 这里收录了物品和生物名称、任务提示、角色对白、字幕与游戏指南。译文沿用 Minecraft 简体中文版的常用术语，也会根据角色口吻和游戏场景调整表达。
 
-[查看合并译文](build_pack/texts/zh_CN.lang) · [按模组查找译文](translated/) · [翻译示例](#翻译示例)
+[**下载汉化包 v2.3.13（.mcpack）**](https://github.com/DPswxz/MC-Bedrock-Addons-zh_CN/releases/download/v2.3.13/Localization_zh_CN_v2.3.13.mcpack) · [全部版本](https://github.com/DPswxz/MC-Bedrock-Addons-zh_CN/releases) · [翻译说明](#翻译说明) · [支持模组](#支持模组)
 
-## 使用方法
+## 翻译说明
 
-1. 先安装并启用对应的附加包，确认游戏语言为简体中文。
-2. 如需全部译文，打开[合并译文](build_pack/texts/zh_CN.lang)，选择 **Download raw file** 下载。只需要某个模组时，点击下表中的中文名称。
-3. 把需要的词条合并到自己资源包的 `texts/zh_CN.lang` 中。同名翻译键只保留一条，保留自己资源包的 `pack.name` 和 `pack.description`。
-4. 确认 `texts/languages.json` 包含 `zh_CN`，将汉化资源包放在对应附加包上方，再重新进入世界。
+本项目收录的模组均由我本人在 **Minecraft 官方市场**购买。汉化包仅提供中文翻译，不包含原模组。
 
-仓库仅提供翻译文件。`.lang` 文件不能直接双击导入游戏，使用时需要已有的资源包。脚本里写死的文字可能仍会显示英文。
+**仅保证译文在官方市场发布的最新版模组中生效。** 第三方修改版或旧版本可能使用不同的翻译键，导致部分译文无法显示。模组更新后，新增内容可能需要等汉化包跟进。
+
+想为新的模组添加汉化？欢迎[提交需求](https://github.com/DPswxz/MC-Bedrock-Addons-zh_CN/issues/new)，写明模组名称、版本和市场链接。已有译文的朋友也可以直接提交合并请求（Pull Request），一起补充和打磨中文翻译。请只提交相关译文，保留原有翻译键和占位符，不要上传完整模组文件。
+
+## 安装与使用
+
+1. 下载上方的 `Localization_zh_CN_v2.3.13.mcpack`，用 Minecraft 基岩版打开，等待导入完成。
+2. 打开世界设置，在“资源包”中激活 `Localization_zh_CN`，将它移到对应模组的资源包上方。
+3. 确认已启用原模组，将游戏语言设为简体中文，再进入世界。
+
+如需查看或修改译文，可打开[合并译文](build_pack/texts/zh_CN.lang)或[按模组查找](translated/)。脚本中没有提供翻译键的文字可能仍会显示英文。
 
 ## 修正精翻版
 
@@ -72,16 +79,9 @@
 - 各模组独立计数，共用的翻译键会重复计入。清单内的 33 个模组合并去重后共有 **52,816** 个翻译键。
 - **装饰工艺**目前仅覆盖部分内容。**更多方块**对应 v2.1.0，未收录 v2.1.1 新增的两条更新日志。
 
-## 翻译示例
+## 反馈与纠错
 
-| 模组     | 翻译键                                          | 英文原文                 | 简体中文       |
-| :------- | :---------------------------------------------- | :----------------------- | :------------- |
-| 永恒洞穴 | `block.panascais_caves:deepslate_ruby_ore.name` | Deepslate Ruby Ore       | 深层红宝石矿石 |
-| 列车     | `form.locomotive.horn`                          | Blow horn near crossings | 接近道口时鸣笛 |
-| 村民新闻 | `handbook.oreville_vn:alurcr.odplew.get`        | Trade with Villager #5   | 找村民5号交易  |
-| 龙       | `item.shapescape_dra:thunder_dragon_egg`        | Thunder Dragon Egg       | 闪电龙蛋       |
-
-反馈错译或漏译时，请附上模组名称、版本、游戏截图或翻译键，方便定位具体文本。
+发现错译或漏译时，请[提交反馈](https://github.com/DPswxz/MC-Bedrock-Addons-zh_CN/issues/new)，附上模组名称、版本和游戏截图。如果知道对应的翻译键，也请一并写上。
 
 [m1]: translated/villager_news.zh_CN.lang
 [m2]: translated/plenty_of_blocks.zh_CN.lang
