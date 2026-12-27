@@ -1,0 +1,11 @@
+text.oreville_sss.elmtml=盔甲受击音效 §8穿戴盔甲的玩家或生物受伤时，盔甲会发出铿锵声。
+text.oreville_sss.pwwtrc=死亡消散音效 §8生物死亡消散时发出“噗”的声响，体型越大的生物音调越低。
+text.oreville_sss.wfgtok=完整体验包含所有音效，其中包括可能与其他资源包冲突的音效。兼容模式会剔除这些音效以保持兼容。\n\n如需与 Actions & Stuff 同时使用，请将本资源包切换至兼容模式，并在加载顺序中将其置于 Actions & Stuff 上方。\n\n你可以通过下方的资源包设置进一步自定义完整体验。
+text.oreville_sss.biyzki=骑马马铠音效 §8骑乘装备马铠的马匹时，每次奔跑都会伴随马铠晃动的声响。
+text.oreville_sss.mvdukv=物品切换音效 §8在快捷栏切换物品，或悦灵与铜傀儡更换手持物品时播放音效。
+text.oreville_sss.umsqev=经验球生成音效 §8每当经验球出现时播放音效。
+zgkbsz.oreville_sss.entity.tmvmou=生物：消散
+zgkbsz.oreville_sss.entity.plqpta.ugblmc=经验球：出现
+zgkbsz.oreville_sss.entity.pig.zvbqlr=猪：加速
+zgkbsz.oreville_sss.item.bulvyx=物品：切换
+zgkbsz.oreville_sss.item.ourzus.ilzqus=武器：挥动

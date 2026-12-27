@@ -1,0 +1,10 @@
+ftb_tc.welcome=§eTinkers' Construct Lite§r 已成功加载！
+ftb_tc.book=§d一本被遗忘的古籍在低语中现身于你的脚边，好奇心驱使着你走近……§r
+entity.ftb_tc:casting_table.name=铸件台
+entity.ftb_tc:casting_basin.name=铸造盆
+entity.ftb_tc:melter.name=熔化炉
+ftb_tc:jig_computer.addon_stats=Tinkers' Construct 统计数据
+ftb_tc:bone_tool=使用骨制工具转化的生物。
+ftb_tc:slime_island=召唤的史莱姆岛。
+ftb_tc:cleaver=使用劈刀击杀的生物。
+ftb_tc:credits.for.computers=Tinkers' Construct（制作：FTB）

@@ -1,0 +1,26 @@
+tile.ml_pb:base_inicial.name=新手基地
+tile.ml_pb:base_mina.name=采矿前哨
+tile.ml_pb:base_acampamento.name=旅人营地
+tile.ml_pb:base_cacador.name=猎人基地
+tile.ml_pb:base_alquimista.name=女巫基地
+tile.ml_pb:base_torre.name=炼金术士高塔
+tile.ml_pb:base_nether.name=下界基地
+tile.ml_pb:base_end.name=末地基地
+tile.ml_pb:base_rancho.name=牧场基地
+tile.ml_pb:base_neve.name=雪地基地
+tile.ml_pb:base_fazenda.name=农场基地
+tile.ml_pb:base_minerador.name=矿工基地
+tile.ml_pb:base_arvore.name=树屋基地
+tile.ml_pb:base_fortaleza.name=要塞基地
+tile.ml_pb:base_suprema.name=终极基地
+item.ml_pb:guidebook=便携基地指南
+
+ml_pb.msg.save_first=§c请先收起基地！破坏前请先与其交互。§r
+ml_pb.msg.sneak_to_exit=潜行以退出
+ml_pb.msg.area_blocked=§c有障碍物阻挡！请先清理框选区域。§r
+ml_pb.msg.player_blocking=§c有人正站在基地展开的区域内！§r
+ml_pb.msg.not_owner=§c该基地归 %s 所有。§r
+
+ml_pb.lore.owner=§7所有者：%s§r
+ml_pb.lore.house_id=§7基地 #%s§r
+ml_pb.lore.rotation=§8朝向：%s°§r

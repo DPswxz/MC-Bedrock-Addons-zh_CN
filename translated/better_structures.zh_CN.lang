@@ -1,0 +1,920 @@
+############## Items #################
+item.ecbl_bs:item_green_endstone_chain=绿末地石锁链~LINEBREAK~§6[Better Structures]
+item.ecbl_bs:lying_skeleton_placer=躺卧的骷髅~LINEBREAK~§6[Better Structures]
+item.ecbl_bs:sitting_skeleton_placer=坐着的骷髅~LINEBREAK~§6[Better Structures]
+item.ecbl_bs:crystal_heart=§c水晶之心~LINEBREAK~§6[Better Structures]
+item.ecbl_bs:chest_key=宝箱钥匙~LINEBREAK~§6[Better Structures]
+item.ecbl_bs:locked_chest_item=上锁的箱子~LINEBREAK~§6[Better Structures]
+item.ecbl_bs:mace_pillager_item=劫掠兽战锤~LINEBREAK~§6[Better Structures]
+item.ecbl_bs:dagger=匕首~LINEBREAK~§6[Better Structures]
+item.ecbl_bs:item_milk_bottle=牛奶瓶~LINEBREAK~§6[Better Structures]
+item.ecbl_bs:item_portal_dipped_sword=传送门淬炼剑~LINEBREAK~§6[Better Structures]
+item.ecbl_bs:chorus_key.name=紫颂钥匙~LINEBREAK~§7§o用于开启末地城塞之门~LINEBREAK~§r§6[Better Structures]
+item.ecbl_bs:item_shulker_dust=潜影粉~LINEBREAK~§6[Better Structures]
+item.ecbl_bs:item_shulkerite=潜影合金~LINEBREAK~§6[Better Structures]
+item.ecbl_bs:item_end_crystal_shards=末地水晶碎片~LINEBREAK~§6[Better Structures]
+item.ecbl_bs:end_crystal_shield=末地水晶盾~LINEBREAK~§6[Better Structures]
+
+item.ecbl_bs:metal_torch_item=金属火把~LINEBREAK~§6[Better Structures]
+item.ecbl_bs:metal_soul_torch_item=金属灵魂火把~LINEBREAK~§6[Better Structures]
+
+item.ecbl_bs:totem_of_thunderstorm_item=§3雷暴图腾~LINEBREAK~§6[Better Structures]
+item.ecbl_bs:totem_of_turtle_item=§a海龟图腾~LINEBREAK~§6[Better Structures]
+item.ecbl_bs:totem_of_negation_item=§d净化图腾~LINEBREAK~§6[Better Structures]
+
+item.ecbl_bs:totem_of_thunderstorm_animation=§3雷暴图腾~LINEBREAK~§6[Better Structures]
+item.ecbl_bs:totem_of_turtle_animation=§a海龟图腾~LINEBREAK~§6[Better Structures]
+item.ecbl_bs:totem_of_negation_animation=§d净化图腾~LINEBREAK~§6[Better Structures]
+
+item.ecbl_bs:item_shulkerite_katana=潜影合金太刀~LINEBREAK~§6[Better Structures]
+item.ecbl_bs:shulkerite_helmet=潜影合金头盔~LINEBREAK~§6[Better Structures]
+item.ecbl_bs:shulkerite_chestplate=潜影合金胸甲~LINEBREAK~§6[Better Structures]
+item.ecbl_bs:shulkerite_leggings=潜影合金护腿~LINEBREAK~§6[Better Structures]
+item.ecbl_bs:shulkerite_boots=潜影合金靴子~LINEBREAK~§6[Better Structures]
+item.ecbl_bs:end_crystal_battleaxe=末地水晶战斧~LINEBREAK~§6[Better Structures]
+item.ecbl_bs:infused_ender_pearl.name=注能末影珍珠~LINEBREAK~§6[Better Structures]
+
+##spawnEggs
+item.spawn_egg.entity.ecbl_bs:illager_pirate.name=灾厄海盗刷怪蛋~LINEBREAK~§6[Better Structures]
+item.ecbl_bs:mimic_item=宝箱怪刷怪蛋~LINEBREAK~§6[Better Structures]
+item.spawn_egg.entity.ecbl_bs:lava_spirit.name=熔岩之灵刷怪蛋~LINEBREAK~§6[Better Structures]
+item.spawn_egg.entity.ecbl_bs:mace_pillager.name=重锤掠夺者刷怪蛋~LINEBREAK~§6[Better Structures]
+item.spawn_egg.entity.ecbl_bs:elder_pillager.name=长老掠夺者刷怪蛋~LINEBREAK~§6[Better Structures]
+item.spawn_egg.entity.ecbl_bs:mummy.name=木乃伊刷怪蛋~LINEBREAK~§6[Better Structures]
+item.spawn_egg.entity.ecbl_bs:goblin.name=哥布林刷怪蛋~LINEBREAK~§6[Better Structures]
+item.spawn_egg.entity.ecbl_bs:imp.name=小恶魔刷怪蛋~LINEBREAK~§6[Better Structures]
+item.spawn_egg.entity.ecbl_bs:end_sentinel.name=末地哨兵刷怪蛋~LINEBREAK~§6[Better Structures]
+item.spawn_egg.entity.ecbl_bs:chorus_knight.name=紫颂骑士刷怪蛋~LINEBREAK~§6[Better Structures]
+item.spawn_egg.entity.ecbl_bs:aggressive_enderman.name=狂暴末影人刷怪蛋~LINEBREAK~§6[Better Structures]
+
+###Loot chests
+item.spawn_egg.entity.ecbl_bs:dungeon.loot.name=地牢战利品 - 箱子~LINEBREAK~§6[Better Structures]
+item.spawn_egg.entity.ecbl_bs:desert_temple.loot.name=沙漠神殿战利品 - 箱子~LINEBREAK~§6[Better Structures]
+item.spawn_egg.entity.ecbl_bs:jungle_temple.loot.name=丛林圣殿战利品 - 箱子~LINEBREAK~§6[Better Structures]
+item.spawn_egg.entity.ecbl_bs:nether_fortress.loot.name=下界城塞战利品 - 箱子~LINEBREAK~§6[Better Structures]
+item.spawn_egg.entity.ecbl_bs:witch_hut.loot.name=沼泽小屋战利品 - 箱子~LINEBREAK~§6[Better Structures]
+item.spawn_egg.entity.ecbl_bs:ruins.loot.name=遗迹战利品 - 箱子~LINEBREAK~§6[Better Structures]
+item.spawn_egg.entity.ecbl_bs:pillager_ship.loot.name=掠夺者海盗船战利品 - 箱子~LINEBREAK~§6[Better Structures]
+item.spawn_egg.entity.ecbl_bs:pillager_camp.loot.name=掠夺者营地战利品 - 箱子~LINEBREAK~§6[Better Structures]
+item.spawn_egg.entity.ecbl_bs:trader_camp.loot.name=商人营地战利品 - 箱子~LINEBREAK~§6[Better Structures]
+
+item.spawn_egg.entity.ecbl_bs:end_citadel_door.name=末地城塞之门刷怪蛋~LINEBREAK~§6[Better Structures]
+
+##spawn mobs 1
+item.spawn_egg.entity.ecbl_bs:dungeon.mobs_1.name=地牢生物 - 1~LINEBREAK~§6[Better Structures]
+item.spawn_egg.entity.ecbl_bs:desert_temple.mobs_1.name=沙漠神殿生物 - 1~LINEBREAK~§6[Better Structures]
+item.spawn_egg.entity.ecbl_bs:jungle_temple.mobs_1.name=丛林圣殿生物 - 1~LINEBREAK~§6[Better Structures]
+item.spawn_egg.entity.ecbl_bs:nether_fortress.mobs_1.name=下界城塞生物 - 1~LINEBREAK~§6[Better Structures]
+item.spawn_egg.entity.ecbl_bs:witch_hut.mobs_1.name=沼泽小屋生物 - 1~LINEBREAK~§6[Better Structures]
+item.spawn_egg.entity.ecbl_bs:ruins.mobs_1.name=遗迹生物 - 1~LINEBREAK~§6[Better Structures]
+item.spawn_egg.entity.ecbl_bs:pillager_ship.mobs_1.name=掠夺者海盗船生物 - 1~LINEBREAK~§6[Better Structures]
+item.spawn_egg.entity.ecbl_bs:pillager_camp.mobs_1.name=掠夺者营地生物 - 1~LINEBREAK~§6[Better Structures]
+item.spawn_egg.entity.ecbl_bs:trader_camp.mobs_1.name=商人营地生物 - 1~LINEBREAK~§6[Better Structures]
+
+############## Blocks #################
+tile.ecbl_bs:empty.block.name=空方块~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:end_alarm_tracking_corner.name=§d末地警报器追踪角点~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:end_alarm_marker.name=末地警报器标记~LINEBREAK~§6[Better Structures]
+
+tile.ecbl_bs:unstable_crystal_terminal.name=不稳定水晶终端~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:end_respawn_anchor.name=末地重生锚~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:end_bulb.name=末地灯~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:end_lantern.name=末地灯笼~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:end_trial_spawner.name=末地试炼刷怪笼~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:end_alarm.name=末地警报器~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:green_endstone_chain.name=绿末地石锁链~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:ceiling_spikes.name=末地天花板尖刺~LINEBREAK~§6[Better Structures]
+
+tile.ecbl_bs:mimic_fake_hitbox.name=伪宝箱怪碰撞箱~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:chest_fake_hitbox.name=伪上锁箱子碰撞箱~LINEBREAK~§6[Better Structures]
+
+tile.ecbl_bs:brazier.name=火盆~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:soul_brazier.name=灵魂火盆~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:health_statue.name=生命雕像~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:gravestone.name=墓碑~LINEBREAK~§6[Better Structures]
+
+## totems ##
+tile.ecbl_bs:totem_of_undying.name=不死图腾方块~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:totem_of_undying_stand.name=不死图腾底座~LINEBREAK~§6[Better Structures]
+
+tile.ecbl_bs:totem_of_negation.name=净化图腾方块~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:totem_of_negation_stand.name=净化图腾底座~LINEBREAK~§6[Better Structures]
+
+tile.ecbl_bs:totem_of_storm.name=风暴图腾方块~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:totem_of_storm_stand.name=风暴图腾底座~LINEBREAK~§6[Better Structures]
+
+tile.ecbl_bs:totem_of_turtle.name=海龟图腾方块~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:totem_of_turtle_stand.name=海龟图腾底座~LINEBREAK~§6[Better Structures]
+
+########sandstone set##
+tile.ecbl_bs:sandstone_pillar_end_lower.name=砂岩柱底端~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:sandstone_pillar_side.name=砂岩柱身~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:sandstone_pillar_side_upper.name=砂岩柱顶端~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:sandstone_pillar.name=砂岩柱~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:carved_sandstone.name=雕刻砂岩~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:sandstone_bricks.name=砂岩砖~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:chiseled_sandstone_bricks.name=纹饰砂岩砖~LINEBREAK~§6[Better Structures]
+
+########stone set##
+tile.ecbl_bs:stone_pillar_end_lower.name=石柱底端~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:stone_pillar_side.name=石柱身~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:stone_pillar_side_upper.name=石柱顶端~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:stone_pillar.name=石柱~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:mossy_stone_pillar_end_lower.name=苔石柱底端~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:mossy_stone_pillar_side.name=苔石柱身~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:mossy_stone_pillar_side_upper.name=苔石柱顶端~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:mossy_stone_pillar.name=苔石柱~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:chiseled_stone_bricks.name=纹饰石砖~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:chiseled_mossy_stone_bricks.name=纹饰苔石砖~LINEBREAK~§6[Better Structures]
+
+########cobblestone ##
+tile.ecbl_bs:cobblestone_bricks.name=圆石砖~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:mossy_cobblestone_bricks.name=苔圆石砖~LINEBREAK~§6[Better Structures]
+
+########torchs##
+tile.ecbl_bs:metal_torch.name=金属火把~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:metal_soul_torch.name=金属灵魂火把~LINEBREAK~§6[Better Structures]
+
+
+########unstabble Blocks
+tile.ecbl_bs:unstable_sandstone.name=不稳定砂岩~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:unstable_stone_bricks.name=不稳定石砖~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:unstable_mossy_cobblestone.name=不稳定苔石~LINEBREAK~§6[Better Structures]
+
+########spike blocks
+tile.ecbl_bs:spike_block.name=尖刺方块~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:venom_spike_block.name=剧毒尖刺方块~LINEBREAK~§6[Better Structures]
+
+########Chorus set##
+tile.ecbl_bs:chorus_block.name=紫颂块~LINEBREAK~§6[Better Structures]
+
+tile.ecbl_bs:chorus_cracked_small_bricks.name=裂纹小紫颂砖~LINEBREAK~§6[Better Structures]
+
+tile.ecbl_bs:chorus_small_bricks.name=小紫颂砖~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:chorus_small_brick_stairs.name=小紫颂砖楼梯~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:chorus_small_brick_slab.name=小紫颂砖台阶~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:chorus_small_brick_wall.name=小紫颂砖墙~LINEBREAK~§6[Better Structures]
+
+tile.ecbl_bs:chorus_bricks.name=紫颂砖~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:chorus_brick_stairs.name=紫颂砖楼梯~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:chorus_brick_slab.name=紫颂砖台阶~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:chorus_bricks_wall.name=紫颂砖墙~LINEBREAK~§6[Better Structures]
+
+tile.ecbl_bs:chorus_polished.name=磨制紫颂块~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:chorus_polished_stairs.name=磨制紫颂楼梯~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:chorus_polished_slab.name=磨制紫颂台阶~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:chorus_polished_wall.name=磨制紫颂墙~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:chorus_chiseled.name=雕纹紫颂块~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:chorus_carved.name=雕刻紫颂块~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:chorus_carved_block_with_bulb.name=带灯雕刻紫颂块~LINEBREAK~§6[Better Structures]
+
+tile.ecbl_bs:chorus_pillar_end_lower.name=紫颂柱底端~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:chorus_pillar_side.name=紫颂柱身~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:chorus_pillar_side_upper.name=紫颂柱顶端~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:chorus_pillar.name=紫颂柱~LINEBREAK~§6[Better Structures]
+
+tile.ecbl_bs:chorus_cracked_bricks.name=裂纹紫颂砖~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:chorus_cracked_slab.name=裂纹紫颂砖台阶~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:chorus_cracked_stairs.name=裂纹紫颂砖楼梯~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:chorus_cracked_wall.name=裂纹紫颂砖墙~LINEBREAK~§6[Better Structures]
+
+tile.ecbl_bs:chorus_cracked_large_tiles.name=裂纹大紫颂瓦~LINEBREAK~§6[Better Structures]
+
+tile.ecbl_bs:chorus_large_tiles.name=大紫颂瓦~LINEBREAK~§6[Better Structures]
+
+tile.ecbl_bs:chorus_bulb.name=紫颂灯块~LINEBREAK~§6[Better Structures]
+
+########endstone set##
+
+tile.ecbl_bs:endstone_pillar_end_lower.name=末地石柱底端~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:endstone_pillar_side.name=末地石柱身~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:endstone_pillar_side_upper.name=末地石柱顶端~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:endstone_pillar.name=末地石柱~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:endstone_small_bricks.name=小末地石砖~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:endstone_polished.name=磨制末地石~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:endstone_chiseled.name=雕纹末地石~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:endstone_carved.name=雕刻末地石~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:cracked_endstone_bricks.name=裂纹末地石砖~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:cracked_endstone_small_bricks.name=裂纹小末地石砖~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:endstone_small_slab.name=小末地石砖台阶~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:endstone_small_stairs.name=小末地石砖楼梯~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:endstone_small_wall.name=小末地石砖墙~LINEBREAK~§6[Better Structures]
+########## supercharged shulker cannon block
+tile.ecbl_bs:supercharged_shulker_cannon_block.name=超充能潜影炮~LINEBREAK~§6[Better Structures]
+
+tile.ecbl_bs:desert_temple.common.mobs.name=沙漠神殿普通刷怪笼
+tile.ecbl_bs:jungle_temple.common.mobs.name=丛林神庙普通刷怪笼
+tile.ecbl_bs:nether_fortress.common.mobs.name=下界要塞普通刷怪笼
+tile.ecbl_bs:pillager_camp.common.mobs.name=掠夺者营地普通刷怪笼
+tile.ecbl_bs:ship.common.mobs.name=海盗船普通刷怪笼
+tile.ecbl_bs:witch_hut.common.mobs.name=女巫小屋普通刷怪笼
+
+tile.ecbl_bs:desert_temple.creeper.mobs.name=沙漠神殿苦力怕刷怪笼
+tile.ecbl_bs:dungeon.creeper.mobs.name=地牢苦力怕刷怪笼
+tile.ecbl_bs:jungle_temple.creeper.mobs.name=丛林神庙苦力怕刷怪笼
+tile.ecbl_bs:nether_fortress.creeper.mobs.name=下界要塞苦力怕刷怪笼
+tile.ecbl_bs:ruins.creeper.mobs.name=遗迹苦力怕刷怪笼
+tile.ecbl_bs:ship.creeper.mobs.name=海盗船苦力怕刷怪笼
+tile.ecbl_bs:witch_hut.creeper.mobs.name=女巫小屋苦力怕刷怪笼
+
+tile.ecbl_bs:desert_temple.difficult.mobs.name=沙漠神殿高难刷怪笼
+tile.ecbl_bs:jungle_temple.difficult.mobs.name=丛林神庙高难刷怪笼
+tile.ecbl_bs:nether_fortress.difficult.mobs.name=下界要塞高难刷怪笼
+tile.ecbl_bs:pillager_camp.difficult.mobs.name=掠夺者营地高难刷怪笼
+tile.ecbl_bs:ship.difficult.mobs.name=海盗船高难刷怪笼
+tile.ecbl_bs:trader_camp.difficult.mobs.name=商人营地高难刷怪笼
+
+tile.ecbl_bs:totem.generator.name=图腾生成器
+tile.ecbl_bs:particle.ashes.name=灰烬粒子生成器
+tile.ecbl_bs:particle.cockroaches.name=蟑螂粒子生成器
+tile.ecbl_bs:particle.fireflies.name=萤火虫粒子生成器
+tile.ecbl_bs:particle.moth.name=飞蛾粒子生成器
+tile.ecbl_bs:particle.soul.name=灵魂粒子生成器
+
+############## Entity #################
+entity.ecbl_bs:end_sentinel.name=末地哨兵~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:illager_pirate.name=灾厄海盗~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:mace_pillager.name=重锤掠夺者~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:elder_pillager.name=长老掠夺者~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:elder_magic.name=长老掠夺者魔法~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:goblin.name=哥布林~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:imp.name=小恶魔~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:mimic.name=宝箱怪~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:dead_lying_skeleton.name=倒卧的骷髅骸骨~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:locked_chest_entity.name=上锁的箱子~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:aggressive_enderman.name=狂暴末影人~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:end_citadel_door.name=末地城塞之门~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:supercharged_shulker_cannon_entity.name=超充能潜影炮~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:chorus_knight.name=紫颂骑士~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:chorus_knight_skill.name=紫颂骑士重击~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:chorus_knight_projectile.name=紫颂骑士弹射物~LINEBREAK~§6[Better Structures]
+
+entity.ecbl_bs:unstable_end_crystal.name=不稳定末地水晶~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:massive_end_crystal.name=巨型末地水晶~LINEBREAK~§6[Better Structures]
+
+
+
+##################################################################################################################
+
+## Guidebook 
+
+item.ecbl_bs:guidebook=更好结构指南
+
+form.ecbl_bs.guide_book.main.title=更好结构指南
+form.ecbl_bs.guide_book.main.body=欢迎来到§6更好结构§r！~LINEBREAK~~LINEBREAK~本模组为你的世界加入了经典 Minecraft 结构的全新重制版以及众多原创结构。~LINEBREAK~~LINEBREAK~这些结构将为你带来全新的挑战、刺激的冒险以及遍布各个生物群系的探索体验。
+
+form.ecbl_bs.guide_book.main.how_to_play=玩法说明
+form.ecbl_bs.guide_book.main.explore_structures=探索结构
+form.ecbl_bs.guide_book.main.end_update=2.0：末地更新
+form.ecbl_bs.guide_book.main.blocks=方块
+form.ecbl_bs.guide_book.main.items=物品
+form.ecbl_bs.guide_book.main.mobs=生物
+form.ecbl_bs.guide_book.main.settings=设置
+form.ecbl_bs.guide_book.main.vote_update=更新投票、获取帮助并加入社区！
+
+form.ecbl_bs.guide_book.vote_update.title=更新投票、获取帮助并加入社区！
+form.ecbl_bs.guide_book.vote_update.body=别错过精彩内容，§3立即加入我们的 Discord 社区§r，与其他玩家交流、获取帮助并为新内容投票。~LINEBREAK~~LINEBREAK~§6https://eternalcreations.games/discord
+
+##buttons
+form.ecbl_bs.guide_book.button.close=关闭
+form.ecbl_bs.guide_book.button.back=返回
+
+##  HowToPlay
+form.ecbl_bs.guide_book.how_to_play.title=玩法说明
+form.ecbl_bs.guide_book.how_to_play.body=§3玩法说明：§r~LINEBREAK~所有结构都会在游玩过程中自然生成。只需自由探索世界，你便会陆续发现重制版与全新的结构。部分结构十分隐蔽、守卫森严，或是需要通过跑酷与解谜才能通行。
+
+##Buttons
+form.ecbl_bs.guide_book.how_to_play.how_to_play_1=如何合成指南
+form.ecbl_bs.guide_book.how_to_play.how_to_play_1.title=如何合成指南
+form.ecbl_bs.guide_book.how_to_play.how_to_play_1.body=§3描述：§r本指南收录了关于§e更好结构§r的所有核心信息。~LINEBREAK~~LINEBREAK~§6合成配方：§r~LINEBREAK~~LINEBREAK~- A = 木棍~LINEBREAK~- B = 书~LINEBREAK~~LINEBREAK~[A] [A] [A]~LINEBREAK~[A] [B] [A]~LINEBREAK~[A] [A] [A]
+
+######  Explore Structures
+form.ecbl_bs.guide_book.explore_structures.title=探索结构
+form.ecbl_bs.guide_book.explore_structures.body=选择一个结构以了解更多：
+
+##Buttons
+form.ecbl_bs.guide_book.explore_structures.grand_pyramid=宏伟金字塔
+form.ecbl_bs.guide_book.explore_structures.jungle_sanctuary=丛林圣殿
+form.ecbl_bs.guide_book.explore_structures.wandering_trader_camp=流浪商人营地
+form.ecbl_bs.guide_book.explore_structures.pillager_camp=掠夺者营地
+form.ecbl_bs.guide_book.explore_structures.pillager_ship=掠夺者海盗船
+form.ecbl_bs.guide_book.explore_structures.ruins=遗迹
+form.ecbl_bs.guide_book.explore_structures.dungeon=地牢
+form.ecbl_bs.guide_book.explore_structures.swamp_hut=沼泽小屋
+form.ecbl_bs.guide_book.explore_structures.end_citadel=末地城塞
+form.ecbl_bs.guide_book.explore_structures.nether_citadel=下界城塞
+
+
+form.ecbl_bs.guide_book.explore_structures.grand_pyramid.title=宏伟金字塔
+form.ecbl_bs.guide_book.explore_structures.grand_pyramid.body=§3描述：§r灵感源自原版沙漠神殿的巨型结构，生成于沙漠生物群系，并与原版结构共存。~LINEBREAK~特色内容：~LINEBREAK~- 跑酷挑战~LINEBREAK~- 致命陷阱~LINEBREAK~- 自定义生物遭遇战~LINEBREAK~- 丰厚战利品奖励
+
+form.ecbl_bs.guide_book.explore_structures.jungle_sanctuary.title=丛林圣殿
+form.ecbl_bs.guide_book.explore_structures.jungle_sanctuary.body=§3描述：§r灵感源自原版丛林神庙的巨型结构，生成于丛林生物群系，并与原版结构共存。废墟深处隐藏着尖刺陷阱与敌对生物。
+
+form.ecbl_bs.guide_book.explore_structures.wandering_trader_camp.title=流浪商人营地
+form.ecbl_bs.guide_book.explore_structures.wandering_trader_camp.body=§3描述：§r一处和平的装饰性结构，宛如商人的临时驻地，内有羊驼、货箱与帐篷。既能营造氛围，也藏有基础战利品。可在平原、热带草原和森林生物群系中找到。
+
+
+form.ecbl_bs.guide_book.explore_structures.pillager_camp.title=掠夺者营地
+form.ecbl_bs.guide_book.explore_structures.pillager_camp.body=§3描述：§r掠夺者用于发动袭击的防御据点，内有帐篷、瞭望塔、战利品储藏点及敌对敌人，如同一处小型训练营。可在针叶林、平原和森林生物群系中找到。
+
+
+form.ecbl_bs.guide_book.explore_structures.pillager_ship.title=掠夺者海盗船
+form.ecbl_bs.guide_book.explore_structures.pillager_ship.body=§3描述：§r由灾厄村民驾驶的远洋海盗船。危险重重但蕴藏战利品，漂浮于开阔海域，可在海洋和深海生物群系中找到。
+
+form.ecbl_bs.guide_book.explore_structures.ruins.title=遗迹
+form.ecbl_bs.guide_book.explore_structures.ruins.body=§3描述：§r零散分布、杂草丛生的遗迹，广泛生成于丛林、平原、针叶林、森林等多数生物群系中。主要作为环境景观结构，但有时也隐藏着战利品或刷出怪物。
+
+
+form.ecbl_bs.guide_book.explore_structures.dungeon.title=地牢
+form.ecbl_bs.guide_book.explore_structures.dungeon.body=§3描述：§r灵感源自原版地牢的地下多房间墓穴，拥有不同主题的区域。它会与原版地牢共同生成，而不会将其替换。
+
+form.ecbl_bs.guide_book.explore_structures.swamp_hut.title=沼泽小屋
+form.ecbl_bs.guide_book.explore_structures.swamp_hut.body=§3描述：§r重制为沼泽深处阴森诡异的小屋。女巫用于炼金与黑暗仪式的沼泽小屋，如今也是你酿造药水和收获下界疣的好去处。
+
+form.ecbl_bs.guide_book.explore_structures.end_citadel.title=末地城塞
+form.ecbl_bs.guide_book.explore_structures.end_citadel.body=§3描述：§r位于末地的全新后期地牢，以一座高耸的尖塔为核心。§7需要鞘翅。§r~LINEBREAK~~LINEBREAK~§3攻略目标：§r~LINEBREAK~- 使用箱子中找到的紫颂钥匙，开启尖塔底部的末地城塞之门。~LINEBREAK~~LINEBREAK~- 逐层向上攀登，一路击败末地试炼刷怪笼与超充能潜影炮。~LINEBREAK~~LINEBREAK~- 与发射紫色光束的不稳定末地水晶底部的终端方块交互，以关闭它们的攻击。~LINEBREAK~~LINEBREAK~- 利用不稳定水晶摧毁尖塔顶端的巨型末地水晶，以此削弱紫颂骑士。~LINEBREAK~~LINEBREAK~- 击败紫颂骑士，赢取末地城塞的丰厚战利品。~LINEBREAK~~LINEBREAK~§6提示§r：如果你在攻克城塞时遇到困难，不妨试试隐身药水！
+
+form.ecbl_bs.guide_book.explore_structures.nether_citadel.title=下界城塞
+
+form.ecbl_bs.guide_book.explore_structures.nether_citadel.body=§3描述：§r一座宏伟而阴森的巨型结构矗立于下界深处。在它的中央，一座黑暗高塔囚禁着痛苦游荡的受难灵魂，带翼小恶魔则在城墙间巡逻。火星粒子在空中翻涌，营造出令人窒息的压迫氛围。这座宛如迷宫的险恶要塞，对任何冒险家而言都是一场致命试炼。
+
+## End Update
+form.ecbl_bs.guide_book.end_update.title=2.0 更新 - 末地更新
+form.ecbl_bs.guide_book.end_update.body=欢迎体验更好结构的首个大型更新！~LINEBREAK~~LINEBREAK~本次更新聚焦于末地维度，并推出了专为高难度探索打造的后期地牢——§u末地城塞§r。~LINEBREAK~~LINEBREAK~选择一个主题以了解更多：
+
+## Blocks
+form.ecbl_bs.guide_book.blocks.title=方块
+form.ecbl_bs.guide_book.blocks.body=选择一个方块以了解更多：
+
+#### Buttons Blocks
+###Sandstone set
+form.ecbl_bs.guide_book.blocks.sandstone_set=砂岩系列
+
+form.ecbl_bs.guide_book.sandstone_set.title=砂岩系列
+form.ecbl_bs.guide_book.sandstone_set.body=选择一个方块以了解更多：
+
+##
+form.ecbl_bs.guide_book.sandstone_set.sandstone_bricks=砂岩砖
+form.ecbl_bs.guide_book.sandstone_set.sandstone_bricks.title=砂岩砖
+form.ecbl_bs.guide_book.sandstone_set.sandstone_bricks.body=§3描述：§r兼具装饰性与结构性的砂岩变体。~LINEBREAK~~LINEBREAK~§6合成配方：§r~LINEBREAK~~LINEBREAK~- A = 砂岩~LINEBREAK~~LINEBREAK~[A] [A] [A]~LINEBREAK~[A] [A] [A]~LINEBREAK~[A] [A] [A]
+
+##
+form.ecbl_bs.guide_book.sandstone_set.carved_sandstone=雕刻砂岩
+form.ecbl_bs.guide_book.sandstone_set.carved_sandstone.title=雕刻砂岩
+form.ecbl_bs.guide_book.sandstone_set.carved_sandstone.body=§3描述：§r表面光滑并刻有花纹的砂岩，常用于铺设地面或中央基座。~LINEBREAK~~LINEBREAK~§6合成配方：§r~LINEBREAK~~LINEBREAK~- A = 砂岩台阶~LINEBREAK~~LINEBREAK~[A] [A]~LINEBREAK~[A] [A]
+
+##
+form.ecbl_bs.guide_book.sandstone_set.patterned_sandstone_bricks=纹饰砂岩砖
+form.ecbl_bs.guide_book.sandstone_set.patterned_sandstone_bricks.title=纹饰砂岩砖
+form.ecbl_bs.guide_book.sandstone_set.patterned_sandstone_bricks.body=§3描述：§r细节精致、带有铭文般纹路的砂岩砖，常用于在谜题或关键房间中巧妙指引玩家。~LINEBREAK~~LINEBREAK~§6合成配方：§r~LINEBREAK~~LINEBREAK~- A = 砂岩砖~LINEBREAK~~LINEBREAK~[A] [A]~LINEBREAK~[A] [A]
+
+##
+form.ecbl_bs.guide_book.sandstone_set.sandstone_pillar=砂岩柱
+form.ecbl_bs.guide_book.sandstone_set.sandstone_pillar.title=砂岩柱
+form.ecbl_bs.guide_book.sandstone_set.sandstone_pillar.body=§3描述：§r用于支撑立柱与神殿建筑的竖直柱状方块。~LINEBREAK~~LINEBREAK~§6合成配方：§r~LINEBREAK~~LINEBREAK~- A = 砂岩~LINEBREAK~~LINEBREAK~[A]~LINEBREAK~[A]
+
+##
+form.ecbl_bs.guide_book.sandstone_set.unstable_sandstone=不稳定砂岩
+form.ecbl_bs.guide_book.sandstone_set.unstable_sandstone.title=不稳定砂岩
+form.ecbl_bs.guide_book.sandstone_set.unstable_sandstone.body=§3描述：§r脆弱易碎的砂岩，在玩家踩上去约 1 秒后便会崩塌。~LINEBREAK~~LINEBREAK~§6获取方式：§r在结构中发现。
+
+###stone set
+form.ecbl_bs.guide_book.blocks.stone_set=石质系列
+
+form.ecbl_bs.guide_book.stone_set.title=石质系列
+form.ecbl_bs.guide_book.stone_set.body=选择一个方块以了解更多：
+
+##
+form.ecbl_bs.guide_book.stone_set.stone_pillar=石柱
+form.ecbl_bs.guide_book.stone_set.stone_pillar.title=石柱
+form.ecbl_bs.guide_book.stone_set.stone_pillar.body=§3描述：§r常用于墓穴和要塞的结构性石质立柱方块。~LINEBREAK~~LINEBREAK~§6合成配方：§r~LINEBREAK~~LINEBREAK~- A = 石砖~LINEBREAK~~LINEBREAK~[A]~LINEBREAK~[A]
+
+##
+form.ecbl_bs.guide_book.stone_set.mossy_stone_pillar=苔石柱
+form.ecbl_bs.guide_book.stone_set.mossy_stone_pillar.title=苔石柱
+form.ecbl_bs.guide_book.stone_set.mossy_stone_pillar.body=§3描述：§r石柱的风化长苔变体，常见于潮湿或杂草丛生的遗迹中。~LINEBREAK~~LINEBREAK~§6合成配方：§r~LINEBREAK~~LINEBREAK~- A = 苔石砖~LINEBREAK~~LINEBREAK~[A]~LINEBREAK~[A]
+
+##
+form.ecbl_bs.guide_book.stone_set.patterned_stone_bricks=纹饰石砖
+form.ecbl_bs.guide_book.stone_set.patterned_stone_bricks.title=纹饰石砖
+form.ecbl_bs.guide_book.stone_set.patterned_stone_bricks.body=§3描述：§r刻有古老纹饰的石砖，常用于遗迹、地牢或关键谜题标记。~LINEBREAK~~LINEBREAK~§6合成配方：§r~LINEBREAK~~LINEBREAK~- A = 石砖~LINEBREAK~~LINEBREAK~[A] [A]~LINEBREAK~[A] [A]
+
+##
+form.ecbl_bs.guide_book.stone_set.patterned_mossy_stone_bricks=纹饰苔石砖
+form.ecbl_bs.guide_book.stone_set.patterned_mossy_stone_bricks.title=纹饰苔石砖
+form.ecbl_bs.guide_book.stone_set.patterned_mossy_stone_bricks.body=§3描述：§r纹饰石砖的风化长苔变体，常见于潮湿或杂草丛生的遗迹中。~LINEBREAK~~LINEBREAK~§6合成配方：§r~LINEBREAK~~LINEBREAK~- A = 苔石砖~LINEBREAK~~LINEBREAK~[A] [A]~LINEBREAK~[A] [A]
+
+##
+form.ecbl_bs.guide_book.stone_set.unstable_stone_bricks=不稳定石砖
+form.ecbl_bs.guide_book.stone_set.unstable_stone_bricks.title=不稳定石砖
+form.ecbl_bs.guide_book.stone_set.unstable_stone_bricks.body=§3描述：§r脆弱易碎的石砖，在玩家踩上去约 1 秒后便会崩塌。~LINEBREAK~~LINEBREAK~§6获取方式：§r在结构中发现。
+
+
+###cobblestone set
+form.ecbl_bs.guide_book.blocks.cobblestone_set=圆石系列
+
+form.ecbl_bs.guide_book.cobblestone_set.title=圆石系列
+form.ecbl_bs.guide_book.cobblestone_set.body=选择一个方块以了解更多：
+
+##
+form.ecbl_bs.guide_book.cobblestone_set.cobblestone_bricks=圆石砖
+form.ecbl_bs.guide_book.cobblestone_set.cobblestone_bricks.title=圆石砖
+form.ecbl_bs.guide_book.cobblestone_set.cobblestone_bricks.body=§3描述：§r粗琢而成的加固石砖，质感十足，非常适合乡村风格建筑。~LINEBREAK~~LINEBREAK~§6合成配方：§r~LINEBREAK~~LINEBREAK~- A = 圆石~LINEBREAK~~LINEBREAK~[A] [A]~LINEBREAK~[A] [A]
+
+##
+form.ecbl_bs.guide_book.cobblestone_set.mossy_cobblestone_bricks=苔圆石砖
+form.ecbl_bs.guide_book.cobblestone_set.mossy_cobblestone_bricks.title=苔圆石砖
+form.ecbl_bs.guide_book.cobblestone_set.mossy_cobblestone_bricks.body=§3描述：§r长满青苔的圆石砖变体。~LINEBREAK~~LINEBREAK~§6合成配方：§r~LINEBREAK~~LINEBREAK~- A = 苔石~LINEBREAK~~LINEBREAK~[A] [A]~LINEBREAK~[A] [A]
+
+##
+form.ecbl_bs.guide_book.cobblestone_set.unstable_mossy_cobblestone=不稳定苔石
+form.ecbl_bs.guide_book.cobblestone_set.unstable_mossy_cobblestone.title=不稳定苔石
+form.ecbl_bs.guide_book.cobblestone_set.unstable_mossy_cobblestone.body=§3描述：§r脆弱易碎的苔石，在玩家踩上去约 1 秒后便会崩塌。~LINEBREAK~~LINEBREAK~§6获取方式：§r在结构中发现。
+
+###Decorations
+form.ecbl_bs.guide_book.blocks.decorations=装饰系列
+form.ecbl_bs.guide_book.decorations.title=装饰系列
+form.ecbl_bs.guide_book.decorations.body=选择一个方块以了解更多：
+
+##
+form.ecbl_bs.guide_book.decorations.metal_torch=金属火把
+form.ecbl_bs.guide_book.decorations.metal_torch.title=金属火把
+form.ecbl_bs.guide_book.decorations.metal_torch.body=§3描述：§r坚固耐用的光源，常见于陷阱与遗迹之中。~LINEBREAK~~LINEBREAK~§6合成配方：§r~LINEBREAK~~LINEBREAK~- A = 铁粒~LINEBREAK~- B = 火把~LINEBREAK~~LINEBREAK~[A] [B] [A]~LINEBREAK~[  ] [A] [  ]~LINEBREAK~~LINEBREAK~功能§a用途：§r~LINEBREAK~- 交互可熄灭火焰~LINEBREAK~- 使用打火石交互可重新点燃火焰。
+
+##
+form.ecbl_bs.guide_book.decorations.metal_soul_torch=金属灵魂火把
+form.ecbl_bs.guide_book.decorations.metal_soul_torch.title=金属灵魂火把
+form.ecbl_bs.guide_book.decorations.metal_soul_torch.body=§3描述：§r散发出阴冷幽光的火把，常用于下界结构之中。~LINEBREAK~~LINEBREAK~§6合成配方：§r~LINEBREAK~~LINEBREAK~- A = 铁粒~LINEBREAK~- B = 灵魂火把~LINEBREAK~~LINEBREAK~[A] [B] [A]~LINEBREAK~[  ] [A] [  ]~LINEBREAK~~LINEBREAK~功能§a用途：§r~LINEBREAK~- 交互可熄灭火焰~LINEBREAK~- 使用打火石交互可重新点燃火焰。
+
+##
+form.ecbl_bs.guide_book.decorations.brazier=火盆
+form.ecbl_bs.guide_book.decorations.brazier.title=火盆
+form.ecbl_bs.guide_book.decorations.brazier.body=§3描述：§r可用于照明与烹饪的仪式火盆。~LINEBREAK~~LINEBREAK~§6合成配方：§r~LINEBREAK~~LINEBREAK~- A = 铁栏杆~LINEBREAK~- B = 铁锭~LINEBREAK~- C = 煤炭或木炭~LINEBREAK~~LINEBREAK~[A] [ ] [A]~LINEBREAK~[B] [C] [B]~LINEBREAK~~LINEBREAK~功能§a用途：§r~LINEBREAK~- 可使用打火石或火焰弹点燃~LINEBREAK~- 手持任意锹交互即可熄灭。~LINEBREAK~将生肉放在点燃的火盆上即可烤熟。~LINEBREAK~- 对站在其上的玩家造成火焰伤害。
+
+##
+form.ecbl_bs.guide_book.decorations.soul_brazier=灵魂火盆
+form.ecbl_bs.guide_book.decorations.soul_brazier.title=灵魂火盆
+form.ecbl_bs.guide_book.decorations.soul_brazier.body=§3描述：§r可用于照明与烹饪的仪式火盆。~LINEBREAK~~LINEBREAK~§6合成配方：§r~LINEBREAK~~LINEBREAK~- A = 铁栏杆~LINEBREAK~- B = 铁锭~LINEBREAK~- C = 灵魂沙~LINEBREAK~~LINEBREAK~[A] [ ] [A]~LINEBREAK~[B] [C] [B]~LINEBREAK~~LINEBREAK~功能§a用途：§r~LINEBREAK~- 可使用打火石或火焰弹点燃~LINEBREAK~- 手持任意锹交互即可熄灭。~LINEBREAK~将生肉放在点燃的火盆上即可烤熟。~LINEBREAK~- 对站在其上的玩家造成火焰伤害。
+
+##
+form.ecbl_bs.guide_book.decorations.gravestone=墓碑
+form.ecbl_bs.guide_book.decorations.gravestone.title=墓碑
+form.ecbl_bs.guide_book.decorations.gravestone.body=§3描述：§r散发着黑暗能量的古老墓碑，偶尔会从地底召唤僵尸和骷髅。~LINEBREAK~~LINEBREAK~§6合成配方：§r~LINEBREAK~~LINEBREAK~- A = 安山岩~LINEBREAK~[A]~LINEBREAK~[A]~LINEBREAK~[A]
+
+##
+form.ecbl_bs.guide_book.decorations.dead_lying_skeleton=倒卧的骷髅骸骨
+form.ecbl_bs.guide_book.decorations.dead_lying_skeleton.title=倒卧的骷髅骸骨
+form.ecbl_bs.guide_book.decorations.dead_lying_skeleton.body=§3描述：§r可交互的骸骨方块，受击时会掉落骨头。攻击 5 次后消失，每次击中都会掉落骨头。~LINEBREAK~~LINEBREAK~§6获取方式：§r在结构中发现。
+
+## Misc Block Set
+form.ecbl_bs.guide_book.blocks.misc=杂项方块系列
+form.ecbl_bs.guide_book.misc.title=杂项方块系列
+form.ecbl_bs.guide_book.misc.body=选择一个方块以了解更多：
+
+##
+form.ecbl_bs.guide_book.misc.spike_block=尖刺方块
+form.ecbl_bs.guide_book.misc.spike_block.title=尖刺方块
+form.ecbl_bs.guide_book.misc.spike_block.body=§3描述：§r地面陷阱，跌落其上时会造成伤害并施加缓慢效果。~LINEBREAK~~LINEBREAK~§6合成配方：§r~LINEBREAK~~LINEBREAK~- A = 竹子~LINEBREAK~- B = 任意木台阶~LINEBREAK~~LINEBREAK~[A] [A] [A]~LINEBREAK~[B] [B] [B]
+
+##
+form.ecbl_bs.guide_book.misc.venom_spike_block=剧毒尖刺方块
+form.ecbl_bs.guide_book.misc.venom_spike_block.title=剧毒尖刺方块
+form.ecbl_bs.guide_book.misc.venom_spike_block.body=§3描述：§r危险的地面陷阱，不仅会造成伤害，还会施加持续 15 秒的中毒效果。~LINEBREAK~~LINEBREAK~§6合成配方：§r~LINEBREAK~~LINEBREAK~- A = 剧毒药水~LINEBREAK~- B = 尖刺方块~LINEBREAK~~LINEBREAK~[A]~LINEBREAK~[B]
+
+##
+form.ecbl_bs.guide_book.misc.totem_stand=图腾底座
+form.ecbl_bs.guide_book.misc.totem_stand.title=图腾底座
+form.ecbl_bs.guide_book.misc.totem_stand.body=§3描述：§r用于安放图腾的装饰基座。~LINEBREAK~~LINEBREAK~§6获取方式：§r在结构中发现。
+
+##
+form.ecbl_bs.guide_book.misc.health_statue=生命雕像
+form.ecbl_bs.guide_book.misc.health_statue.title=生命雕像
+form.ecbl_bs.guide_book.misc.health_statue.body=§3描述：§r一座神秘的雕像，接受水晶之心作为祭品，并以此赐予玩家生命值提升。~LINEBREAK~~LINEBREAK~§3功能说明：§r~LINEBREAK~主手持水晶之心与其交互，即可获得 +4 生命值（生命提升）。每名玩家最多可使用 5 次（总计 +20 生命值），使用时还会获得持续 10 秒的生命恢复 V。~LINEBREAK~~LINEBREAK~§6获取方式：§r在结构中发现。
+
+## End Block Sets
+form.ecbl_bs.guide_book.blocks.endstone_set=末地石系列
+form.ecbl_bs.guide_book.endstone_set.title=末地石系列
+form.ecbl_bs.guide_book.endstone_set.body=选择一个方块以了解更多：
+
+form.ecbl_bs.guide_book.endstone_set.endstone_small_bricks=小末地石砖
+form.ecbl_bs.guide_book.endstone_set.endstone_small_bricks.title=小末地石砖
+form.ecbl_bs.guide_book.endstone_set.endstone_small_bricks.body=§3描述：§r末地石的装饰性小砖变体。~LINEBREAK~~LINEBREAK~§6合成配方：§r切石机配方，使用末地石砖制作。
+
+form.ecbl_bs.guide_book.endstone_set.endstone_polished=磨制末地石
+form.ecbl_bs.guide_book.endstone_set.endstone_polished.title=磨制末地石
+form.ecbl_bs.guide_book.endstone_set.endstone_polished.body=§3描述：§r光滑平整的末地石磨制变体，适合简洁美观的装饰。~LINEBREAK~~LINEBREAK~§6合成配方：§r切石机配方，使用末地石砖制作。
+
+form.ecbl_bs.guide_book.endstone_set.endstone_chiseled=雕纹末地石
+form.ecbl_bs.guide_book.endstone_set.endstone_chiseled.title=雕纹末地石
+form.ecbl_bs.guide_book.endstone_set.endstone_chiseled.body=§3描述：§r带有精美雕花图案的装饰性末地石。~LINEBREAK~~LINEBREAK~§6合成配方：§r切石机配方，使用末地石砖制作。
+
+form.ecbl_bs.guide_book.endstone_set.endstone_carved=雕刻末地石
+form.ecbl_bs.guide_book.endstone_set.endstone_carved.title=雕刻末地石
+form.ecbl_bs.guide_book.endstone_set.endstone_carved.body=§3描述：§r表面光滑、刻有精致浅纹的雕刻末地石。~LINEBREAK~~LINEBREAK~§6合成配方：§r切石机配方，使用末地石砖制作。
+
+form.ecbl_bs.guide_book.endstone_set.endstone_pillar=末地石柱
+form.ecbl_bs.guide_book.endstone_set.endstone_pillar.title=末地石柱
+form.ecbl_bs.guide_book.endstone_set.endstone_pillar.body=§3描述：§r由末地石砖制成的装饰性立柱方块。~LINEBREAK~~LINEBREAK~§6合成配方：§r切石机配方。
+
+form.ecbl_bs.guide_book.endstone_set.cracked_endstone_bricks=裂纹末地石砖
+form.ecbl_bs.guide_book.endstone_set.cracked_endstone_bricks.title=裂纹末地石砖
+form.ecbl_bs.guide_book.endstone_set.cracked_endstone_bricks.body=§3描述：§r历经风化、布满裂纹的末地石砖。~LINEBREAK~~LINEBREAK~§6合成配方：§r在熔炉中烧炼§u末地石砖§r获得。
+
+form.ecbl_bs.guide_book.endstone_set.cracked_endstone_small_bricks=裂纹小末地石砖
+form.ecbl_bs.guide_book.endstone_set.cracked_endstone_small_bricks.title=裂纹小末地石砖
+form.ecbl_bs.guide_book.endstone_set.cracked_endstone_small_bricks.body=§3描述：§r小末地石砖的裂纹变体，适合营造沧桑古旧的末地风格。~LINEBREAK~~LINEBREAK~§6合成配方：§r在熔炉中烧炼§u小末地石砖§r获得。
+
+form.ecbl_bs.guide_book.endstone_set.endstone_small_stairs=小末地石砖楼梯
+form.ecbl_bs.guide_book.endstone_set.endstone_small_stairs.title=小末地石砖楼梯
+form.ecbl_bs.guide_book.endstone_set.endstone_small_stairs.body=§3描述：§r小末地石砖的楼梯变体。~LINEBREAK~~LINEBREAK~§6合成配方：§r切石机配方，使用末地石砖制作。
+
+form.ecbl_bs.guide_book.endstone_set.endstone_small_slab=小末地石砖台阶
+form.ecbl_bs.guide_book.endstone_set.endstone_small_slab.title=小末地石砖台阶
+form.ecbl_bs.guide_book.endstone_set.endstone_small_slab.body=§3描述：§r小末地石砖的台阶变体。~LINEBREAK~~LINEBREAK~§6合成配方：§r切石机配方，使用末地石砖制作。
+
+form.ecbl_bs.guide_book.endstone_set.endstone_small_wall=小末地石砖墙
+form.ecbl_bs.guide_book.endstone_set.endstone_small_wall.title=小末地石砖墙
+form.ecbl_bs.guide_book.endstone_set.endstone_small_wall.body=§3描述：§r小末地石砖的墙变体。~LINEBREAK~~LINEBREAK~§6合成配方：§r切石机配方，消耗 2 个末地石砖制作。
+
+form.ecbl_bs.guide_book.blocks.green_endstone_set=绿末地石系列
+form.ecbl_bs.guide_book.green_endstone_set.title=绿末地石系列
+form.ecbl_bs.guide_book.green_endstone_set.body=选择一个方块以了解更多：
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_bricks=绿末地石砖
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_bricks.title=绿末地石砖
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_bricks.body=§3描述：§r装饰性方块，仅可在末地城塞中获得。~LINEBREAK~~LINEBREAK~§6获取方式：§r仅在末地城塞中生成，无合成配方。
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_small_bricks=小绿末地石砖
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_small_bricks.title=小绿末地石砖
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_small_bricks.body=§3描述：§r装饰性方块，由末地城塞中发现的材料制成。~LINEBREAK~~LINEBREAK~§6合成配方：§r在切石机中使用绿末地石砖制作。
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_tiles=绿末地石瓦
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_tiles.title=绿末地石瓦
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_tiles.body=§3描述：§r装饰性方块，由末地城塞中发现的材料制成。~LINEBREAK~~LINEBREAK~§6合成配方：§r在切石机中使用绿末地石砖制作。
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_pillar=绿末地石柱
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_pillar.title=绿末地石柱
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_pillar.body=§3描述：§r装饰性立柱方块，由末地城塞中发现的材料制成。~LINEBREAK~~LINEBREAK~§6合成配方：§r在切石机中使用绿末地石砖制作。
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_polished=磨制绿末地石
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_polished.title=磨制绿末地石
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_polished.body=§3描述：§r装饰性方块，由末地城塞中发现的材料制成。~LINEBREAK~~LINEBREAK~§6合成配方：§r在切石机中使用绿末地石砖制作。
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_chiseled=雕纹绿末地石
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_chiseled.title=雕纹绿末地石
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_chiseled.body=§3描述：§r装饰性方块，由末地城塞中发现的材料制成。~LINEBREAK~~LINEBREAK~§6合成配方：§r在切石机中使用绿末地石砖制作。
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_carved=雕刻绿末地石
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_carved.title=雕刻绿末地石
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_carved.body=§3描述：§r装饰性方块，由末地城塞中发现的材料制成。~LINEBREAK~~LINEBREAK~§6合成配方：§r在切石机中使用绿末地石砖制作。
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_chain=绿末地石锁链
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_chain.title=绿末地石锁链
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_chain.body=§3描述：§r装饰性悬挂方块，由末地城塞中发现的材料制成。~LINEBREAK~~LINEBREAK~§6合成配方：§r在切石机中使用绿末地石砖制作。
+
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_stairs=绿末地石砖楼梯
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_stairs.title=绿末地石砖楼梯
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_stairs.body=§3描述：§r绿末地石砖的楼梯变体，由末地城塞中发现的材料制成。~LINEBREAK~~LINEBREAK~§6合成配方：§r在切石机中使用绿末地石砖制作。
+
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_slab=绿末地石砖台阶
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_slab.title=绿末地石砖台阶
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_slab.body=§3描述：§r绿末地石砖的台阶变体，由末地城塞中发现的材料制成。~LINEBREAK~~LINEBREAK~§6合成配方：§r在切石机中使用绿末地石砖制作。
+
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_wall=绿末地石砖墙
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_wall.title=绿末地石砖墙
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_wall.body=§3描述：§r绿末地石砖的墙变体，由末地城塞中发现的材料制成。~LINEBREAK~~LINEBREAK~§6合成配方：§r在切石机中使用绿末地石砖制作。
+
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_small_stairs=小绿末地石砖楼梯
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_small_stairs.title=小绿末地石砖楼梯
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_small_stairs.body=§3描述：§r小绿末地石砖的楼梯变体，由末地城塞中发现的材料制成。~LINEBREAK~~LINEBREAK~§6合成配方：§r在切石机中使用小绿末地石砖制作。
+
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_small_slab=小绿末地石砖台阶
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_small_slab.title=小绿末地石砖台阶
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_small_slab.body=§3描述：§r小绿末地石砖的台阶变体，由末地城塞中发现的材料制成。~LINEBREAK~~LINEBREAK~§6合成配方：§r在切石机中使用小绿末地石砖制作。
+
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_small_wall=小绿末地石砖墙
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_small_wall.title=小绿末地石砖墙
+form.ecbl_bs.guide_book.green_endstone_set.green_endstone_small_wall.body=§3描述：§r小绿末地石砖的墙变体，由末地城塞中发现的材料制成。~LINEBREAK~~LINEBREAK~§6合成配方：§r在切石机中使用小绿末地石砖制作。
+
+form.ecbl_bs.guide_book.blocks.chorus_block_set=紫颂方块系列
+form.ecbl_bs.guide_book.chorus_block_set.title=紫颂方块系列
+form.ecbl_bs.guide_book.chorus_block_set.body=选择一个方块以了解更多：
+form.ecbl_bs.guide_book.chorus_block_set.chorus_block=紫颂块
+form.ecbl_bs.guide_book.chorus_block_set.chorus_block.title=紫颂块
+form.ecbl_bs.guide_book.chorus_block_set.chorus_block.body=§3描述：§r紫颂方块系列的装饰性基础方块。~LINEBREAK~~LINEBREAK~§6合成配方：§r~LINEBREAK~~LINEBREAK~- A = 紫颂果~LINEBREAK~~LINEBREAK~[A] [A] [A]~LINEBREAK~[A] [A] [A]~LINEBREAK~[A] [A] [A]
+form.ecbl_bs.guide_book.chorus_block_set.chorus_bricks=紫颂砖
+form.ecbl_bs.guide_book.chorus_block_set.chorus_bricks.title=紫颂砖
+form.ecbl_bs.guide_book.chorus_block_set.chorus_bricks.body=§3描述：§r可在末地城塞中获得的紫颂主题装饰方块。~LINEBREAK~~LINEBREAK~§6合成配方：§r切石机配方。
+form.ecbl_bs.guide_book.chorus_block_set.chorus_cracked_bricks=裂纹紫颂砖
+form.ecbl_bs.guide_book.chorus_block_set.chorus_cracked_bricks.title=裂纹紫颂砖
+form.ecbl_bs.guide_book.chorus_block_set.chorus_cracked_bricks.body=§3描述：§r可在末地城塞中获得的紫颂主题装饰方块。~LINEBREAK~~LINEBREAK~§6合成配方：§r在熔炉中烧炼§u紫颂砖§r获得。
+form.ecbl_bs.guide_book.chorus_block_set.chorus_large_tiles=大紫颂瓦
+form.ecbl_bs.guide_book.chorus_block_set.chorus_large_tiles.title=大紫颂瓦
+form.ecbl_bs.guide_book.chorus_block_set.chorus_large_tiles.body=§3描述：§r可在末地城塞中获得的紫颂主题装饰方块。~LINEBREAK~~LINEBREAK~§6合成配方：§r切石机配方。
+form.ecbl_bs.guide_book.chorus_block_set.chorus_cracked_large_tiles=裂纹大紫颂瓦
+form.ecbl_bs.guide_book.chorus_block_set.chorus_cracked_large_tiles.title=裂纹大紫颂瓦
+form.ecbl_bs.guide_book.chorus_block_set.chorus_cracked_large_tiles.body=§3描述：§r可在末地城塞中获得的紫颂主题装饰方块。~LINEBREAK~~LINEBREAK~§6合成配方：§r在熔炉中烧炼§u大紫颂瓦§r获得。
+form.ecbl_bs.guide_book.chorus_block_set.chorus_small_bricks=小紫颂砖
+form.ecbl_bs.guide_book.chorus_block_set.chorus_small_bricks.title=小紫颂砖
+form.ecbl_bs.guide_book.chorus_block_set.chorus_small_bricks.body=§3描述：§r可在末地城塞中获得的紫颂主题装饰方块。~LINEBREAK~~LINEBREAK~§6合成配方：§r切石机配方。
+form.ecbl_bs.guide_book.chorus_block_set.chorus_cracked_small_bricks=裂纹小紫颂砖
+form.ecbl_bs.guide_book.chorus_block_set.chorus_cracked_small_bricks.title=裂纹小紫颂砖
+form.ecbl_bs.guide_book.chorus_block_set.chorus_cracked_small_bricks.body=§3描述：§r可在末地城塞中获得的紫颂主题装饰方块。~LINEBREAK~~LINEBREAK~§6合成配方：§r在熔炉中烧炼§u小紫颂砖§r获得。
+form.ecbl_bs.guide_book.chorus_block_set.chorus_polished=磨制紫颂块
+form.ecbl_bs.guide_book.chorus_block_set.chorus_polished.title=磨制紫颂块
+form.ecbl_bs.guide_book.chorus_block_set.chorus_polished.body=§3描述：§r可在末地城塞中获得的紫颂主题装饰方块。~LINEBREAK~~LINEBREAK~§6合成配方：§r切石机配方。
+form.ecbl_bs.guide_book.chorus_block_set.chorus_pillar=紫颂柱
+form.ecbl_bs.guide_book.chorus_block_set.chorus_pillar.title=紫颂柱
+form.ecbl_bs.guide_book.chorus_block_set.chorus_pillar.body=§3描述：§r可在末地城塞中获得的紫颂主题装饰立柱。~LINEBREAK~~LINEBREAK~§6合成配方：§r切石机配方。
+form.ecbl_bs.guide_book.chorus_block_set.chorus_chiseled=雕纹紫颂块
+form.ecbl_bs.guide_book.chorus_block_set.chorus_chiseled.title=雕纹紫颂块
+form.ecbl_bs.guide_book.chorus_block_set.chorus_chiseled.body=§3描述：§r可在末地城塞中获得的紫颂主题装饰方块。~LINEBREAK~~LINEBREAK~§6合成配方：§r切石机配方。
+form.ecbl_bs.guide_book.chorus_block_set.end_lantern=末地灯笼
+form.ecbl_bs.guide_book.chorus_block_set.end_lantern.title=末地灯笼
+form.ecbl_bs.guide_book.chorus_block_set.end_lantern.body=§3描述：§r独立的末地主题常亮光源方块。它与可开关的§u末地灯§r同为紫颂方块系列中的两种光源方块。
+form.ecbl_bs.guide_book.chorus_block_set.end_bulb=末地灯
+form.ecbl_bs.guide_book.chorus_block_set.end_bulb.title=末地灯
+form.ecbl_bs.guide_book.chorus_block_set.end_bulb.body=§3描述：§r发光方块，可通过交互自由开关。~LINEBREAK~~LINEBREAK~§6合成配方：§r~LINEBREAK~~LINEBREAK~- A = 紫颂块~LINEBREAK~- B = 末地灯笼~LINEBREAK~~LINEBREAK~[ ] [A] [ ]~LINEBREAK~[A] [B] [A]~LINEBREAK~[ ] [A] [ ]
+
+form.ecbl_bs.guide_book.chorus_block_set.chorus_bulb=紫颂灯
+form.ecbl_bs.guide_book.chorus_block_set.chorus_bulb.title=紫颂灯
+form.ecbl_bs.guide_book.chorus_block_set.chorus_bulb.body=§3描述：§r由紫颂材料与末地烛合成的发光方块，能持续发出明亮光照（亮度等级 15）。~LINEBREAK~~LINEBREAK~§6合成配方：§r~LINEBREAK~~LINEBREAK~- A = 末地烛~LINEBREAK~- B = 紫颂块~LINEBREAK~~LINEBREAK~[ ] [A] [ ]~LINEBREAK~[A] [B] [A]~LINEBREAK~[ ] [A] [ ]
+
+form.ecbl_bs.guide_book.chorus_block_set.chorus_brick_stairs=紫颂砖楼梯
+form.ecbl_bs.guide_book.chorus_block_set.chorus_brick_stairs.title=紫颂砖楼梯
+form.ecbl_bs.guide_book.chorus_block_set.chorus_brick_stairs.body=§3描述：§r紫颂砖的楼梯变体，可在末地城塞中获得。~LINEBREAK~~LINEBREAK~§6合成配方：§r切石机配方，使用紫颂砖制作。
+
+form.ecbl_bs.guide_book.chorus_block_set.chorus_brick_slab=紫颂砖台阶
+form.ecbl_bs.guide_book.chorus_block_set.chorus_brick_slab.title=紫颂砖台阶
+form.ecbl_bs.guide_book.chorus_block_set.chorus_brick_slab.body=§3描述：§r紫颂砖的台阶变体，可在末地城塞中获得。~LINEBREAK~~LINEBREAK~§6合成配方：§r切石机配方，使用紫颂砖制作。
+
+form.ecbl_bs.guide_book.chorus_block_set.chorus_bricks_wall=紫颂砖墙
+form.ecbl_bs.guide_book.chorus_block_set.chorus_bricks_wall.title=紫颂砖墙
+form.ecbl_bs.guide_book.chorus_block_set.chorus_bricks_wall.body=§3描述：§r紫颂砖的墙变体，可在末地城塞中获得。~LINEBREAK~~LINEBREAK~§6合成配方：§r切石机配方，使用紫颂砖制作。
+
+form.ecbl_bs.guide_book.chorus_block_set.chorus_cracked_stairs=裂纹紫颂砖楼梯
+form.ecbl_bs.guide_book.chorus_block_set.chorus_cracked_stairs.title=裂纹紫颂砖楼梯
+form.ecbl_bs.guide_book.chorus_block_set.chorus_cracked_stairs.body=§3描述：§r裂纹紫颂砖的楼梯变体，可在末地城塞中获得。~LINEBREAK~~LINEBREAK~§6合成配方：§r在熔炉中烧炼§u紫颂砖楼梯§r获得。
+
+form.ecbl_bs.guide_book.chorus_block_set.chorus_cracked_slab=裂纹紫颂砖台阶
+form.ecbl_bs.guide_book.chorus_block_set.chorus_cracked_slab.title=裂纹紫颂砖台阶
+form.ecbl_bs.guide_book.chorus_block_set.chorus_cracked_slab.body=§3描述：§r裂纹紫颂砖的台阶变体，可在末地城塞中获得。~LINEBREAK~~LINEBREAK~§6合成配方：§r在熔炉中烧炼§u紫颂砖台阶§r获得。
+
+form.ecbl_bs.guide_book.chorus_block_set.chorus_cracked_wall=裂纹紫颂砖墙
+form.ecbl_bs.guide_book.chorus_block_set.chorus_cracked_wall.title=裂纹紫颂砖墙
+form.ecbl_bs.guide_book.chorus_block_set.chorus_cracked_wall.body=§3描述：§r裂纹紫颂砖的墙变体，可在末地城塞中获得。~LINEBREAK~~LINEBREAK~§6合成配方：§r在熔炉中烧炼§u紫颂砖墙§r获得。
+
+form.ecbl_bs.guide_book.chorus_block_set.chorus_small_brick_stairs=小紫颂砖楼梯
+form.ecbl_bs.guide_book.chorus_block_set.chorus_small_brick_stairs.title=小紫颂砖楼梯
+form.ecbl_bs.guide_book.chorus_block_set.chorus_small_brick_stairs.body=§3描述：§r小紫颂砖的楼梯变体，可在末地城塞中获得。~LINEBREAK~~LINEBREAK~§6合成配方：§r切石机配方，使用小紫颂砖制作。
+
+form.ecbl_bs.guide_book.chorus_block_set.chorus_small_brick_slab=小紫颂砖台阶
+form.ecbl_bs.guide_book.chorus_block_set.chorus_small_brick_slab.title=小紫颂砖台阶
+form.ecbl_bs.guide_book.chorus_block_set.chorus_small_brick_slab.body=§3描述：§r小紫颂砖的台阶变体，可在末地城塞中获得。~LINEBREAK~~LINEBREAK~§6合成配方：§r切石机配方，使用小紫颂砖制作。
+
+form.ecbl_bs.guide_book.chorus_block_set.chorus_small_brick_wall=小紫颂砖墙
+form.ecbl_bs.guide_book.chorus_block_set.chorus_small_brick_wall.title=小紫颂砖墙
+form.ecbl_bs.guide_book.chorus_block_set.chorus_small_brick_wall.body=§3描述：§r小紫颂砖的墙变体，可在末地城塞中获得。~LINEBREAK~~LINEBREAK~§6合成配方：§r切石机配方，使用小紫颂砖制作。
+
+form.ecbl_bs.guide_book.chorus_block_set.chorus_polished_stairs=磨制紫颂楼梯
+form.ecbl_bs.guide_book.chorus_block_set.chorus_polished_stairs.title=磨制紫颂楼梯
+form.ecbl_bs.guide_book.chorus_block_set.chorus_polished_stairs.body=§3描述：§r磨制紫颂块的楼梯变体，可在末地城塞中获得。~LINEBREAK~~LINEBREAK~§6合成配方：§r切石机配方，使用磨制紫颂块制作。
+
+form.ecbl_bs.guide_book.chorus_block_set.chorus_polished_slab=磨制紫颂台阶
+form.ecbl_bs.guide_book.chorus_block_set.chorus_polished_slab.title=磨制紫颂台阶
+form.ecbl_bs.guide_book.chorus_block_set.chorus_polished_slab.body=§3描述：§r磨制紫颂块的台阶变体，可在末地城塞中获得。~LINEBREAK~~LINEBREAK~§6合成配方：§r切石机配方，使用磨制紫颂块制作。
+
+form.ecbl_bs.guide_book.chorus_block_set.chorus_polished_wall=磨制紫颂墙
+form.ecbl_bs.guide_book.chorus_block_set.chorus_polished_wall.title=磨制紫颂墙
+form.ecbl_bs.guide_book.chorus_block_set.chorus_polished_wall.body=§3描述：§r磨制紫颂块的墙变体，可在末地城塞中获得。~LINEBREAK~~LINEBREAK~§6合成配方：§r切石机配方，使用磨制紫颂块制作。
+
+form.ecbl_bs.guide_book.blocks.misc_end_blocks=末地杂项方块
+form.ecbl_bs.guide_book.misc_end_blocks.title=末地杂项方块
+form.ecbl_bs.guide_book.misc_end_blocks.body=选择一个方块以了解更多：
+form.ecbl_bs.guide_book.misc_end_blocks.ceiling_spikes=天花板尖刺
+form.ecbl_bs.guide_book.misc_end_blocks.ceiling_spikes.title=天花板尖刺
+form.ecbl_bs.guide_book.misc_end_blocks.ceiling_spikes.body=§3描述：§r可放置的陷阱方块，任何实体触碰后都会受到伤害。~LINEBREAK~~LINEBREAK~§6获取方式：§r仅可在末地城塞中获得。
+form.ecbl_bs.guide_book.misc_end_blocks.end_respawn_anchor=末地重生锚
+form.ecbl_bs.guide_book.misc_end_blocks.end_respawn_anchor.title=末地重生锚
+form.ecbl_bs.guide_book.misc_end_blocks.end_respawn_anchor.body=§3描述：§r适用于末地维度的可充能重生点，最多可使用 4 颗注能末影珍珠充能。~LINEBREAK~~LINEBREAK~§6合成配方：§r~LINEBREAK~~LINEBREAK~- A = 绿末地石砖~LINEBREAK~- B = 末地石~LINEBREAK~- C = 末影之眼~LINEBREAK~~LINEBREAK~[A] [ ] [A]~LINEBREAK~[B] [C] [B]~LINEBREAK~[B] [B] [B]
+form.ecbl_bs.guide_book.misc_end_blocks.end_alarm=末地警报器
+form.ecbl_bs.guide_book.misc_end_blocks.end_alarm.title=末地警报器
+form.ecbl_bs.guide_book.misc_end_blocks.end_alarm.body=§3描述：§r请将其放置在封闭空间内。放置后你有 5 秒时间离开。当下次有玩家进入时，警报将在 3 秒缓冲期后触发。~LINEBREAK~~LINEBREAK~§6获取方式：§r仅可在末地城塞中获得。
+form.ecbl_bs.guide_book.misc_end_blocks.end_citadel_door=末地城塞之门
+form.ecbl_bs.guide_book.misc_end_blocks.end_citadel_door.title=末地城塞之门
+form.ecbl_bs.guide_book.misc_end_blocks.end_citadel_door.body=§3描述：§r通往末地城塞的入口大门。~LINEBREAK~~LINEBREAK~§3功能说明：§r使用紫颂钥匙交互即可开启。
+form.ecbl_bs.guide_book.misc_end_blocks.endstone_mill=末地石磨盘
+form.ecbl_bs.guide_book.misc_end_blocks.endstone_mill.title=末地石磨盘
+form.ecbl_bs.guide_book.misc_end_blocks.endstone_mill.body=§3描述：§r生成于末地城塞结构中的功能性工作台方块。放置后，手持潜影壳与其交互即可研磨出潜影粉。~LINEBREAK~~LINEBREAK~§6获取方式：§r仅在末地城塞中自然生成，无合成配方。
+
+###green endstone set
+tile.ecbl_bs:green_endstone_carved.name=雕刻绿末地石~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:green_endstone_chiseled.name=雕纹绿末地石~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:green_endstone_bricks.name=绿末地石砖~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:green_endstone_small_bricks.name=小绿末地石砖~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:green_endstone_polished.name=磨制绿末地石~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:green_endstone_pillar_end_lower.name=绿末地石柱底端~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:green_endstone_pillar_side_upper.name=绿末地石柱顶端~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:green_endstone_pillar_side.name=绿末地石柱身~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:green_endstone_pillar.name=绿末地石柱~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:green_endstone_tiles.name=绿末地石瓦~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:green_endstone_stairs.name=绿末地石砖楼梯~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:green_endstone_slab.name=绿末地石砖台阶~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:green_endstone_wall.name=绿末地石砖墙~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:green_endstone_small_stairs.name=小绿末地石砖楼梯~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:green_endstone_small_slab.name=小绿末地石砖台阶~LINEBREAK~§6[Better Structures]
+tile.ecbl_bs:green_endstone_small_wall.name=小绿末地石砖墙~LINEBREAK~§6[Better Structures]
+
+## Endstone mill
+
+tile.ecbl_bs:endstone_mill.name=末地石磨盘~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:endstone_mill_entity.name=末地石磨盘实体~LINEBREAK~§6[Better Structures]
+
+######### items ###
+
+form.ecbl_bs.guide_book.items.title=物品
+form.ecbl_bs.guide_book.items.body=选择一个物品以了解更多：
+
+form.ecbl_bs.guide_book.items.totem_of_thunderstorm=雷暴图腾
+form.ecbl_bs.guide_book.items.totem_of_thunderstorm.title=雷暴图腾
+form.ecbl_bs.guide_book.items.totem_of_thunderstorm.body=§3描述：§r蕴含苍穹之怒的神器。当持有者生命值低于 10 点时，图腾会自动触发，唤来雷暴并释放强力风暴冲击击退周围敌人。~LINEBREAK~~LINEBREAK~§d持续时间：§r10 秒~LINEBREAK~~LINEBREAK~§b触发效果：§r~LINEBREAK~- 施加伤害吸收与生命恢复效果。~LINEBREAK~- 击退半径 11 格范围内的生物。~LINEBREAK~- 周期性召唤闪电效果。~LINEBREAK~~LINEBREAK~§e触发条件：§r~LINEBREAK~- 生命值低于 10 点。~LINEBREAK~- 必须手持在主手或副手。~LINEBREAK~~LINEBREAK~§6获取方式：§r在结构中发现。
+
+form.ecbl_bs.guide_book.items.totem_of_turtle=海龟图腾
+form.ecbl_bs.guide_book.items.totem_of_turtle.title=海龟图腾
+form.ecbl_bs.guide_book.items.totem_of_turtle.body=§3描述：§r手持于主手或副手。当你的生命值低于 4 点或受到致命伤害时自动激活并消耗。一层海龟护盾将跟随你 15 秒，为你抵御伤害并拦截附近的弹射物。~LINEBREAK~~LINEBREAK~§d持续时间：§r15 秒~LINEBREAK~~LINEBREAK~§b触发效果：§r~LINEBREAK~- 伤害吸收、抗性提升 V、生命恢复~LINEBREAK~- 召唤跟随你的护盾实体以格挡攻击~LINEBREAK~- 清除或偏转大多数生物发射的弹射物~LINEBREAK~- 清除负面效果（如中毒、缓慢、飘浮）~LINEBREAK~~LINEBREAK~§e触发条件：§r~LINEBREAK~- 生命值低于 4 点或受到致命伤害。~LINEBREAK~- 必须手持在主手或副手。~LINEBREAK~~LINEBREAK~§6获取方式：§r在结构中发现。
+
+form.ecbl_bs.guide_book.items.totem_of_negation=净化图腾
+form.ecbl_bs.guide_book.items.totem_of_negation.title=净化图腾
+form.ecbl_bs.guide_book.items.totem_of_negation.body=§3描述：§r能够驱散腐化的图腾。当持有者濒死或身受重创时，图腾会自动激活，清除所有有害效果并给予治疗。~LINEBREAK~~LINEBREAK~§d持续时间：§r20 秒~LINEBREAK~~LINEBREAK~§b触发效果：§r~LINEBREAK~- 最多清除 7 种负面状态效果：缓慢、挖掘疲劳、虚弱、中毒、凋零、失明、饥饿。~LINEBREAK~- 根据清除的效果数量施加生命恢复~LINEBREAK~- 持续移除后续施加的负面效果~LINEBREAK~- 释放净化粒子与治疗特效~LINEBREAK~~LINEBREAK~§e触发条件：§r~LINEBREAK~- 生命值低于 7 点，或同时拥有 3 种及以上负面状态效果~LINEBREAK~- 必须手持在主手或副手。~LINEBREAK~~LINEBREAK~§6获取方式：§r在结构中发现。
+
+form.ecbl_bs.guide_book.items.crystal_heart=水晶之心
+form.ecbl_bs.guide_book.items.crystal_heart.title=水晶之心
+form.ecbl_bs.guide_book.items.crystal_heart.body=§3描述：§r熠熠生辉、如脉搏般跳动的神器，据信蕴含着远古生命的精华。它承载着治愈能量，能与玩家的生命力相融合。极为稀有，常藏于金字塔宝库或幽深墓穴之中。~LINEBREAK~~LINEBREAK~§a用途：§r将其献给生命雕像以获得生命提升效果，直至死亡为止（最高 +20 点生命值）。每颗水晶之心都能逐步增加你的最大生命值上限，并给予短暂的生命恢复效果。~LINEBREAK~~LINEBREAK~§6获取方式：§r可在含有生命雕像的结构箱子中找到。
+
+form.ecbl_bs.guide_book.items.dagger=匕首
+form.ecbl_bs.guide_book.items.dagger.title=匕首
+form.ecbl_bs.guide_book.items.dagger.body=§3描述：§r小型生物惯用的短小匕首。~LINEBREAK~~LINEBREAK~§c攻击伤害：§r每次攻击 4 点生命值。~LINEBREAK~~LINEBREAK~§6合成配方：§r~LINEBREAK~~LINEBREAK~- A = 木棍~LINEBREAK~- B = 铁锭~LINEBREAK~~LINEBREAK~[   ] [B]~LINEBREAK~[A] [   ]
+
+form.ecbl_bs.guide_book.items.ravager_hammer=劫掠兽战锤
+form.ecbl_bs.guide_book.items.ravager_hammer.title=劫掠兽战锤
+form.ecbl_bs.guide_book.items.ravager_hammer.body=§3描述：§r威力惊人的战锤，重击时能将生物狠狠击飞。~LINEBREAK~~LINEBREAK~§c攻击伤害：§r每次攻击 7 点生命值。~LINEBREAK~~LINEBREAK~§6获取方式：§r由重锤掠夺者掉落
+
+form.ecbl_bs.guide_book.items.milk_bottle=牛奶瓶
+form.ecbl_bs.guide_book.items.milk_bottle.title=牛奶瓶
+form.ecbl_bs.guide_book.items.milk_bottle.body=§3描述：§r饮用后可清除当前所有状态效果，包括飘浮与重力牵引。~LINEBREAK~~LINEBREAK~§6合成配方：§r~LINEBREAK~~LINEBREAK~- A = 玻璃瓶~LINEBREAK~- B = 奶桶~LINEBREAK~~LINEBREAK~[A] [A] [A]~LINEBREAK~[A] [B] [A]~LINEBREAK~[A] [A] [A]
+
+
+form.ecbl_bs.guide_book.items.infused_ender_pearl=注能末影珍珠
+form.ecbl_bs.guide_book.items.infused_ender_pearl.title=注能末影珍珠
+form.ecbl_bs.guide_book.items.infused_ender_pearl.body=§3描述：§r注入了末地能量的末影珍珠。可以像普通末影珍珠一样投掷进行传送，但飞行轨迹更加笔直，传送距离也远超普通末影珍珠。它也是末地重生锚的充能物品，一次最多可装填 4 颗。~LINEBREAK~~LINEBREAK~§6获取方式：§r可在末地城塞的战利品箱中找到，也会由狂暴末影人掉落。
+
+form.ecbl_bs.guide_book.items.chorus_key=紫颂钥匙
+form.ecbl_bs.guide_book.items.chorus_key.title=紫颂钥匙
+form.ecbl_bs.guide_book.items.chorus_key.body=§3描述：§r以紫颂果精华锻造而成的奇特钥匙。用于开启末地城塞的封印大门，每扇门消耗一把。若在非门处使用，它会将你随机传送到附近的位置，效果如同食用紫颂果。~LINEBREAK~~LINEBREAK~§6获取方式：§r可在所有新增结构的战利品箱中找到，也会由末地哨兵掉落。
+
+form.ecbl_bs.guide_book.items.shulkerite=潜影合金
+form.ecbl_bs.guide_book.shulkerite.title=潜影合金
+form.ecbl_bs.guide_book.shulkerite.body=§3描述：§r由潜影粉压缩锻造而成的精炼材料。潜影合金是打造后期末地装备（包括盔甲与武器）的核心材料。~LINEBREAK~~LINEBREAK~§6合成配方：§r~LINEBREAK~~LINEBREAK~- A = 潜影粉~LINEBREAK~~LINEBREAK~[A] [A] [A]~LINEBREAK~[A] [A] [A]~LINEBREAK~[A] [A] [A]~LINEBREAK~~LINEBREAK~选择一个物品以了解更多：
+form.ecbl_bs.guide_book.shulkerite.shulker_dust=潜影粉
+form.ecbl_bs.guide_book.shulkerite.shulker_dust.title=潜影粉
+form.ecbl_bs.guide_book.shulkerite.shulker_dust.body=§3描述：§r在末地石磨盘中研磨潜影壳制成的粉末。~LINEBREAK~~LINEBREAK~§6获取方式：§r手持潜影壳与末地石磨盘交互获得。~LINEBREAK~~LINEBREAK~§6用途：§r在工作台中用 9 份潜影粉合成潜影合金。
+form.ecbl_bs.guide_book.shulkerite.shulkerite_armor=潜影合金盔甲
+form.ecbl_bs.guide_book.shulkerite.shulkerite_armor.title=潜影合金盔甲
+form.ecbl_bs.guide_book.shulkerite.shulkerite_armor.body=§3描述：§r由精炼潜影合金锻造而成的后期高防护盔甲套装。~LINEBREAK~~LINEBREAK~§3套装加成：§r穿戴全套时获得抗性提升 I。每装备一件潜影合金盔甲还会额外提供 10% 的闪避几率。~LINEBREAK~~LINEBREAK~§6合成配方：§r~LINEBREAK~~LINEBREAK~- A = 潜影合金~LINEBREAK~~LINEBREAK~头盔：~LINEBREAK~[A] [A] [A]~LINEBREAK~[A] [ ] [A]~LINEBREAK~~LINEBREAK~胸甲：~LINEBREAK~[A] [ ] [A]~LINEBREAK~[A] [A] [A]~LINEBREAK~[A] [A] [A]~LINEBREAK~~LINEBREAK~护腿：~LINEBREAK~[A] [A] [A]~LINEBREAK~[A] [ ] [A]~LINEBREAK~[A] [ ] [A]~LINEBREAK~~LINEBREAK~靴子：~LINEBREAK~[A] [ ] [A]~LINEBREAK~[A] [ ] [A]
+form.ecbl_bs.guide_book.shulkerite.shulkerite_katana=潜影合金太刀
+form.ecbl_bs.guide_book.shulkerite.shulkerite_katana.title=潜影合金太刀
+form.ecbl_bs.guide_book.shulkerite.shulkerite_katana.body=§3描述：§r灵巧迅捷的近战武器。使用交互技能可发动突刺，穿透敌人并对路径上的所有目标造成伤害。命中目标时有 10% 几率将其传送到 25 格高空。~LINEBREAK~~LINEBREAK~§c攻击伤害：§r9 点生命值~LINEBREAK~~LINEBREAK~§5特殊攻击伤害：§r19 点生命值~LINEBREAK~~LINEBREAK~§6合成配方：§r~LINEBREAK~~LINEBREAK~- A = 潜影合金~LINEBREAK~- B = 木棍~LINEBREAK~~LINEBREAK~[A]~LINEBREAK~[A]~LINEBREAK~[B]
+
+form.ecbl_bs.guide_book.items.end_crystal_shards=末地水晶碎片
+form.ecbl_bs.guide_book.end_crystal_shards.title=末地水晶碎片
+form.ecbl_bs.guide_book.end_crystal_shards.body=§3描述：§r用于合成末地水晶战斧的水晶碎片。~LINEBREAK~~LINEBREAK~§6获取方式：§r可在末地城塞的战利品箱中找到，也会由紫颂骑士掉落，末地试炼刷怪笼同样有几率奖励。~LINEBREAK~~LINEBREAK~选择一个物品以了解更多：
+form.ecbl_bs.guide_book.end_crystal_shards.end_crystal_battleaxe=末地水晶战斧
+form.ecbl_bs.guide_book.end_crystal_shards.end_crystal_battleaxe.title=末地水晶战斧
+form.ecbl_bs.guide_book.end_crystal_shards.end_crystal_battleaxe.body=§3描述：§r高额近战伤害的重型武器。使用交互可发动旋风斩，对周围所有敌人造成伤害。冷却时间：6 秒。~LINEBREAK~~LINEBREAK~§c攻击伤害：§r9 点生命值~LINEBREAK~~LINEBREAK~§6合成配方：§r~LINEBREAK~~LINEBREAK~- A = 末地水晶碎片~LINEBREAK~- B = 木棍~LINEBREAK~~LINEBREAK~[A] [A] [ ]~LINEBREAK~[A] [B] [ ]~LINEBREAK~[ ] [B] [ ]
+form.ecbl_bs.guide_book.end_crystal_shards.end_crystal_shield=末地水晶盾
+form.ecbl_bs.guide_book.end_crystal_shards.end_crystal_shield.title=末地水晶盾
+form.ecbl_bs.guide_book.end_crystal_shards.end_crystal_shield.body=§3描述：§r后期强力盾牌。使用交互可将前方的敌人推开。举盾格挡时可抵御潜影弹及其附加效果。推击技能冷却时间：2 秒。~LINEBREAK~~LINEBREAK~§6合成配方：§r~LINEBREAK~~LINEBREAK~- A = 潜影合金~LINEBREAK~- B = 原版盾牌~LINEBREAK~~LINEBREAK~[A] [ ] [A]~LINEBREAK~[ ] [B] [ ]~LINEBREAK~[A] [ ] [A]
+
+form.ecbl_bs.guide_book.items.portal_dipped_sword=传送门淬炼剑
+form.ecbl_bs.guide_book.items.portal_dipped_sword.title=传送门淬炼剑
+form.ecbl_bs.guide_book.items.portal_dipped_sword.body=§3描述：§r交互时可发动吸血特殊技能的高伤害武器。激活后可在最远 30 格的目标区域内持续 5 秒汲取所有生物的生命值，且不会伤及持有者。~LINEBREAK~~LINEBREAK~§c攻击伤害：§r10 点生命值~LINEBREAK~~LINEBREAK~§6获取方式：§r仅能通过击败紫颂骑士获得。
+
+######### Mobs ###
+
+form.ecbl_bs.guide_book.mobs.title=生物
+form.ecbl_bs.guide_book.mobs.body=选择一个生物以了解更多：
+
+##
+form.ecbl_bs.guide_book.mobs.mimic=宝箱怪
+form.ecbl_bs.guide_book.mobs.mimic.title=宝箱怪
+form.ecbl_bs.guide_book.mobs.mimic.body=§3描述：§r伪装成箱子的怪物，与之交互便会现出原形并发动攻击。~LINEBREAK~~LINEBREAK~§3生成规则：§r结构中的部分箱子实为宝箱怪伪装而成。~LINEBREAK~- 地牢、宏伟金字塔、丛林圣殿、下界城塞、遗迹。~LINEBREAK~~LINEBREAK~§3行为：§r快速追击玩家，命中时施加持续 2 秒的缓慢 I 效果。击败它即可获取战利品。若目标逃出其追击范围，它会重新伪装成箱子。~LINEBREAK~~LINEBREAK~§3攻击伤害：§r4 点生命值 + 缓慢 I~LINEBREAK~~LINEBREAK~§3生命值：§r20 点
+
+##
+form.ecbl_bs.guide_book.mobs.pirate=海盗
+form.ecbl_bs.guide_book.mobs.pirate.title=海盗
+form.ecbl_bs.guide_book.mobs.pirate.body=§3描述：§r卫道士的变体生物，手持长剑并戴着眼罩。~LINEBREAK~~LINEBREAK~§3生成规则：§r会成群结队出现在掠夺者海盗船的甲板上。~LINEBREAK~~LINEBREAK~- 海盗船~LINEBREAK~~LINEBREAK~§3行为：§r与卫道士类似，使用剑进行近身攻击。~LINEBREAK~~LINEBREAK~§3生命值：§r24 点
+
+##
+form.ecbl_bs.guide_book.mobs.lava_spirit=熔岩之灵
+form.ecbl_bs.guide_book.mobs.lava_spirit.title=熔岩之灵
+form.ecbl_bs.guide_book.mobs.lava_spirit.body=§3描述：§r生成于全新下界城塞附近的敌对生物。~LINEBREAK~~LINEBREAK~§3生成规则：§r下界城塞上会出现多只熔岩之灵。~LINEBREAK~~LINEBREAK~- 下界城塞~LINEBREAK~~LINEBREAK~§3行为：§r免疫火焰与熔岩伤害。发射小型火球造成轻微爆炸与燃烧伤害。死亡时会发生爆炸，造成小范围伤害。~LINEBREAK~~LINEBREAK~§3攻击伤害：§r每颗火球命中造成 4 点生命值伤害。~LINEBREAK~~LINEBREAK~§3生命值：§r20 点
+
+##
+form.ecbl_bs.guide_book.mobs.mace_pillager=重锤掠夺者
+form.ecbl_bs.guide_book.mobs.mace_pillager.title=重锤掠夺者
+form.ecbl_bs.guide_book.mobs.mace_pillager.body=§3描述：§r敌对生物，生成于掠夺者前哨站与营地。~LINEBREAK~~LINEBREAK~§3生成规则：§r结构院落内会出现数只。~LINEBREAK~~LINEBREAK~- 掠夺者营地、掠夺者前哨站~LINEBREAK~~LINEBREAK~§3行为：§r挥舞沉重的劫掠兽战锤，造成高额近战伤害与击退效果。招架时会格挡攻击。有稀有几率掉落铁锭或战锤武器。~LINEBREAK~~LINEBREAK~§3攻击伤害：§r造成玩家最大生命值 50% 的伤害（无视护甲）。~LINEBREAK~~LINEBREAK~§3生命值：§r32 点
+
+##
+form.ecbl_bs.guide_book.mobs.elder_pillager=长老掠夺者
+form.ecbl_bs.guide_book.mobs.elder_pillager.title=长老掠夺者
+form.ecbl_bs.guide_book.mobs.elder_pillager.body=§3描述：§r敌对生物，生成于掠夺者前哨站与营地。~LINEBREAK~~LINEBREAK~§3生成规则：§r结构院落内会出现数只。~LINEBREAK~~LINEBREAK~- 掠夺者营地、掠夺者前哨站~LINEBREAK~~LINEBREAK~§3行为：§r从远处施放魔法，造成缓慢及持续少量伤害。可为附近的掠夺者施放治疗法术。身受重伤时会进行短距离传送。掉落稀有魔法材料或附魔书。~LINEBREAK~~LINEBREAK~§3攻击伤害：§r每次法术命中造成 2 点生命值伤害，并附带缓慢效果。~LINEBREAK~~LINEBREAK~§3生命值：§r24 点
+
+##
+form.ecbl_bs.guide_book.mobs.imp=小恶魔
+form.ecbl_bs.guide_book.mobs.imp.title=小恶魔
+form.ecbl_bs.guide_book.mobs.imp.body=§3描述：§r生成于全新下界城塞中的小型敌对生物。~LINEBREAK~~LINEBREAK~§3生成规则：§r会在下界结构内部及周围少量生成。~LINEBREAK~~LINEBREAK~- 下界城塞~LINEBREAK~~LINEBREAK~§3行为：§r使用匕首进行快速近战攻击。长有一对小翅膀，偶尔能短距离飞行。~LINEBREAK~~LINEBREAK~§3攻击伤害：§r3 点生命值~LINEBREAK~~LINEBREAK~§3生命值：§r16 点
+
+##
+form.ecbl_bs.guide_book.mobs.mummy=木乃伊
+form.ecbl_bs.guide_book.mobs.mummy.title=木乃伊
+form.ecbl_bs.guide_book.mobs.mummy.body=§3描述：§r行动迟缓的敌对生物，生成于沙漠陵墓或金字塔中。~LINEBREAK~~LINEBREAK~§3生成规则：§r由宏伟金字塔内的刷怪笼生成，部分也会出现在通道与房间内。~LINEBREAK~~LINEBREAK~- 宏伟金字塔~LINEBREAK~~LINEBREAK~§3行为：§r近战攻击会施加虚弱效果。~LINEBREAK~~LINEBREAK~§3攻击伤害：§r5 点生命值~LINEBREAK~~LINEBREAK~§3生命值：§r32 点
+
+##
+form.ecbl_bs.guide_book.mobs.goblin=哥布林
+form.ecbl_bs.guide_book.mobs.goblin.title=哥布林
+form.ecbl_bs.guide_book.mobs.goblin.body=§3描述：§r出没于森林或洞穴的中立生物，靠得太近时会主动发起攻击。~LINEBREAK~~LINEBREAK~§3生成规则：§r会在地牢与遗迹周围单独或成小群（1-3 只）生成，掠夺者海盗船的甲板上也会生成 1-2 只。~LINEBREAK~~LINEBREAK~- 地牢、掠夺者海盗船和遗迹~LINEBREAK~~LINEBREAK~§3行为：§r使用全新的匕首物品进行快速近战攻击。战斗中有几率暂时偷走玩家装备的武器。~LINEBREAK~~LINEBREAK~§3攻击伤害：§r4 点生命值~LINEBREAK~~LINEBREAK~§3生命值：§r20 点
+
+form.ecbl_bs.guide_book.mobs.end_sentinel=末地哨兵
+form.ecbl_bs.guide_book.mobs.end_sentinel.title=末地哨兵
+form.ecbl_bs.guide_book.mobs.end_sentinel.body=§3描述：§r受紫颂骑士奴役的城塞守卫。虽未手持武器，却以厚重的持盾姿态严密防守。~LINEBREAK~~LINEBREAK~§3生成规则：§r生成于末地城塞周围及末地试炼刷怪笼中。~LINEBREAK~~LINEBREAK~§3行为：§r初次遭遇时处于静止状态，一旦锁定目标便变得极为敏捷。会进行近战打击、进入防御格挡姿态，还能操纵超充能潜影炮。~LINEBREAK~~LINEBREAK~§3攻击伤害：§r7 点生命值~LINEBREAK~~LINEBREAK~§3生命值：§r25 点
+
+form.ecbl_bs.guide_book.blocks.supercharged_shulker_cannon=超充能潜影炮
+form.ecbl_bs.guide_book.blocks.supercharged_shulker_cannon.title=超充能潜影炮
+form.ecbl_bs.guide_book.blocks.supercharged_shulker_cannon.body=§3描述：§r由紫颂骑士魔法驱动的可放置火炮。放置后会生成一台可骑乘的机械，而非普通建筑方块。其发射的潜影弹会施加重力牵引效果，将目标向下拖拽。~LINEBREAK~~LINEBREAK~§3发现地点：§r位于末地城塞中央尖塔周围的平台上。~LINEBREAK~~LINEBREAK~§3用途：§r与无人操纵的火炮交互即可骑乘，转动视角瞄准，就绪后再次交互即可开火。末地哨兵也能操纵它。~LINEBREAK~~LINEBREAK~§3回收方式：§r连续击打无人操纵的火炮，即可将其收回为可放置的方块。
+
+form.ecbl_bs.guide_book.mobs.aggressive_enderman=狂暴末影人
+form.ecbl_bs.guide_book.mobs.aggressive_enderman.title=狂暴末影人
+form.ecbl_bs.guide_book.mobs.aggressive_enderman.body=§3描述：§r注入了紫颂骑士魔法、更加狡诈的末影人。它见人就会主动攻击，无需被直视才会激怒。~LINEBREAK~~LINEBREAK~§3生成规则：§r生成于末地城塞周围，并包含在末地试炼刷怪笼的生物池中。~LINEBREAK~~LINEBREAK~§3行为：§r立即锁定附近的玩家，不会随机传送逃离，且拥有更远的攻击距离，近战压迫感极强。~LINEBREAK~~LINEBREAK~§3攻击伤害：§r3 点生命值~LINEBREAK~~LINEBREAK~§3生命值：§r40 点
+
+form.ecbl_bs.guide_book.mobs.chorus_knight=紫颂骑士
+form.ecbl_bs.guide_book.mobs.chorus_knight.title=紫颂骑士
+form.ecbl_bs.guide_book.mobs.chorus_knight.body=§3描述：§r末地城塞之主。它以魔法驾驭末地水晶，不仅为竞技场上方的巨型水晶赋能，还令四周高塔陷入不稳定状态，以此猎杀入侵者。~LINEBREAK~~LINEBREAK~§3生成规则：§r必定生成于末地城塞顶端、巨型末地水晶的下方。~LINEBREAK~~LINEBREAK~§3行为：§r会立刻攻击任何登上顶端的玩家。战斗分为多个阶段，初期以远程攻击为主，随后转为更具侵略性的近战与水晶攻势。~LINEBREAK~~LINEBREAK~§3生命值：§r375 点
+
+######### Settings ###
+form.ecbl_bs.guide_book.settings.title=设置
+form.ecbl_bs.guide_book.settings.scope_note=§7仅适用于 V1 结构，不含末地城塞。
+form.ecbl_bs.guide_book.settings.vv_toggle=§6绚丽视觉兼容性~LINEBREAK~§7禁用部分粒子以提升性能
+form.ecbl_bs.guide_book.settings.env_toggle=§6禁用本模组中的所有环境粒子
+
+form.ecbl_bs.guide_book.settings.off=关
+form.ecbl_bs.guide_book.settings.low=低
+form.ecbl_bs.guide_book.settings.medium=中
+form.ecbl_bs.guide_book.settings.high=高
+
+notification.ecbl_bs.vv_setting_reminder=§e§l提示：§r如果你正在使用“绚丽视觉”，建议在§e更好结构指南§r中开启§3绚丽视觉兼容性§r设置，以获得最佳画面效果与性能表现。
+notification.ecbl_bs.end_respawn_anchor.set=§7已设置重生点
+
+## Entity Names
+entity.ecbl_bs:explosion.name=爆炸~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:gravestone_entity.name=墓碑实体~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:locked_chest_inventory.name=上锁的箱子物品栏~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:sitting_skeleton.name=坐着的骷髅~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:ticker.name=计时器~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:turtle_shield.name=海龟护盾~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:desert_temple.loot.name=沙漠神殿战利品~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:jungle_temple.loot.name=丛林圣殿战利品~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:witch_hut.loot.name=沼泽小屋战利品~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:lava_spirit.name=熔岩之灵~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:mummy.name=木乃伊~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:lava_spit.name=熔岩喷吐~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:cockroach.name=蟑螂~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:drip_water.name=滴水~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:fireflies.name=萤火虫~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:floating_sand.name=浮沙~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:moth.name=飞蛾~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:nether_ashes.name=下界灰烬~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:nether_souls.name=下界灵魂~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:witch_hut_fog.name=沼泽小屋迷雾~LINEBREAK~§6[Better Structures]
+
+
+
+
+#################### # Interactions
+
+ecbl_bs.action.interact.supercharged.canon=交互以使用
+
+action.hint.exit.ecbl_bs:supercharged_shulker_cannon_entity=交互以使用
+action.ecbl_bs.unstable_crystal.tutorial=按 :_input_key.sneak: 停止控制不稳定末地水晶。~LINEBREAK~按 :_input_key.use: 或 :_input_key.attack: 射击。
+
+##################### END CITADEL >> PLAYER MESSAGES
+notification.ecbl_bs.end_citadel_message_1=§l§6[!]§r使用§u紫颂钥匙§r开启§u城塞之门§r。
+notification.ecbl_bs.end_citadel_message_2=§l§6[!]§r登上高塔。
+notification.ecbl_bs.end_citadel_message_3=§l§6[!]§r与§u终端方块§r交互以关闭§u不稳定末地水晶§r。
+notification.ecbl_bs.end_citadel_message_4=§l§6[!]§r摧毁§u巨型末地水晶§r的各个角。
+notification.ecbl_bs.end_citadel_message_5=§l§6[!]§r击败§u紫颂骑士§r！
+
+## Entity Names
+entity.ecbl_bs:end_citadel_particles.name=末地城塞实体粒子~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:ground_particle.name=地面实体粒子~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:ground_wave.name=地面冲击波实体粒子~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:hitbox_entity.name=碰撞箱实体~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:massive_end_crystal_render.name=巨型末地水晶实体渲染器~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:infused_ender_pearl_projectile.name=注能末影珍珠实体弹射物~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:unstable_end_crystal_render.name=不稳定末地水晶实体渲染器~LINEBREAK~§6[Better Structures]
+entity.ecbl_bs:renderer_entity.name=渲染器~LINEBREAK~§6[Better Structures]
+
+d008d087.6db1.471c.b15c.79d24119aeb0=1.0.53
+3aa08ce8.bb40.4d26.8e5e.1f916fc58e08=

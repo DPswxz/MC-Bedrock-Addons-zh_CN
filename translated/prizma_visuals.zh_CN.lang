@@ -1,0 +1,15 @@
+prizma.ui.vvs.shadow_quality.description=设置方块和实体投射阴影的清晰度与精细度。
+prizma.ui.vvs.point_light_shadow_quality.description=调整火把、荧石等点光源所投射阴影的质量。
+prizma.ui.vvs.point_light_loding_quality.description=控制点光源的加载与可见距离，影响附近同时显示的光源数量。
+prizma.ui.vvs.clouds.description=控制天空中云层的细节与层次感。
+prizma.ui.vvs.volumetric_fog_quality.description=调整洞穴和地表环境中雾气的浓度与真实感。
+prizma.ui.vvs.reflections.description=为水和玻璃等表面启用精细反射效果，在画质与性能之间取得平衡。
+prizma.ui.vvs.bloom.description=在明亮光源周围应用全强度泛光效果，增强高光表现与电影质感。
+prizma.ui.vvs.deferred_render_distance.description=设置精细光照效果的渲染距离。此设置对性能和画质影响较大。
+prizma.ui.vvs.upscaling_percentage.description=调整内部渲染分辨率百分比。数值越高画面越清晰，但可能会降低性能。
+prizma.ui.resource_packs.options=资源包设置
+prizma.ui.resource_packs.description.64x=PRIZMA 增强版 (PLUS)
+prizma.ui.resource_packs.description.32x=PRIZMA 原版风 (VANILLA)
+prizma.ui.resource_packs.description.16x=PRIZMA 经典版 (CLASSIC)
+prizma.ui.resource_packs.subpack_change_warning=§e你必须退出当前世界才能自定义设置。§r
+prizma.ui.vvs.vvs_not_enabled_warning=.

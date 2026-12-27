@@ -1,0 +1,871 @@
+float_vc:itemGroup.name.villager_tools=村民工具方块
+## Items
+item.float_vc:tutorial_book.name=村庄与城市教程书
+
+## Entity Spawn Eggs
+item.spawn_egg.entity.float_vc:villager.name=村庄与城市村民刷怪蛋
+item.spawn_egg.entity.float_vc:villager2.name=村庄与城市村民刷怪蛋
+item.spawn_egg.entity.float_vc:villager_1.name=炼金术士村民刷怪蛋
+item.spawn_egg.entity.float_vc:villager_2.name=烘焙师村民刷怪蛋
+item.spawn_egg.entity.float_vc:villager_3.name=养蜂人村民刷怪蛋
+item.spawn_egg.entity.float_vc:villager_4.name=铁匠村民刷怪蛋
+item.spawn_egg.entity.float_vc:villager_5.name=医生村民刷怪蛋
+item.spawn_egg.entity.float_vc:villager_6.name=渔夫村民刷怪蛋
+item.spawn_egg.entity.float_vc:villager_7.name=玻璃吹制师村民刷怪蛋
+item.spawn_egg.entity.float_vc:villager_8.name=花艺师村民刷怪蛋
+item.spawn_egg.entity.float_vc:villager_9.name=猎人村民刷怪蛋
+item.spawn_egg.entity.float_vc:villager_10.name=遛狗师村民刷怪蛋
+item.spawn_egg.entity.float_vc:villager_11.name=工程师村民刷怪蛋
+item.spawn_egg.entity.float_vc:villager_12.name=寻宝猎人村民刷怪蛋
+item.spawn_egg.entity.float_vc:villager_13.name=厨师村民刷怪蛋
+item.spawn_egg.entity.float_vc:villager_14.name=裁缝村民刷怪蛋
+item.spawn_egg.entity.float_vc:villager_15.name=下界学者村民刷怪蛋
+item.spawn_egg.entity.float_vc:villager_16.name=石雕师村民刷怪蛋
+item.spawn_egg.entity.float_vc:villager_17.name=伐木工村民刷怪蛋
+item.spawn_egg.entity.float_vc:villager_18.name=牧羊人村民刷怪蛋
+item.spawn_egg.entity.float_vc:villager_19.name=园丁村民刷怪蛋
+item.spawn_egg.entity.float_vc:mayor.name=城市市长刷怪蛋
+item.spawn_egg.entity.float_vc:banker.name=城市银行家刷怪蛋
+item.spawn_egg.entity.float_vc:builder.name=城市建筑师刷怪蛋
+item.spawn_egg.entity.float_vc:repair.name=修复刷怪蛋
+item.spawn_egg.entity.float_vc:construct.name=建造刷怪蛋
+item.spawn_egg.entity.float_vc:elevator.name=电梯刷怪蛋
+item.spawn_egg.entity.float_vc:iron_golem.name=城市铁傀儡刷怪蛋
+item.spawn_egg.entity.float_vc:golem_chief.name=傀儡统领刷怪蛋
+item.spawn_egg.entity.float_vc:production_villager_1.name=农业中心管理员刷怪蛋
+item.spawn_egg.entity.float_vc:production_villager_2.name=采矿作业管理员刷怪蛋
+item.spawn_egg.entity.float_vc:production_villager_3.name=纺织厂管理员刷怪蛋
+item.spawn_egg.entity.float_vc:production_villager_4.name=研究实验室管理员刷怪蛋
+item.spawn_egg.entity.float_vc:production_villager_5.name=加工厂管理员刷怪蛋
+item.spawn_egg.entity.float_vc:production_villager_6.name=工艺工坊管理员刷怪蛋
+item.spawn_egg.entity.float_vc:factory_pallet.name=工厂托盘刷怪蛋
+item.spawn_egg.entity.float_vc:production_pallet.name=生产托盘刷怪蛋
+
+## Entity Names
+entity.float_vc:villager.name=村庄与城市村民
+entity.float_vc:villager2.name=村庄与城市村民
+entity.float_vc:villager_1.name=炼金术士
+entity.float_vc:villager_2.name=烘焙师
+entity.float_vc:villager_3.name=养蜂人
+entity.float_vc:villager_4.name=铁匠
+entity.float_vc:villager_5.name=医生
+entity.float_vc:villager_6.name=渔夫
+entity.float_vc:villager_7.name=玻璃吹制师
+entity.float_vc:villager_8.name=花艺师
+entity.float_vc:villager_9.name=猎人
+entity.float_vc:villager_10.name=遛狗师
+entity.float_vc:villager_11.name=工程师
+entity.float_vc:villager_12.name=寻宝猎人
+entity.float_vc:villager_13.name=厨师
+entity.float_vc:villager_14.name=裁缝
+entity.float_vc:villager_15.name=下界学者
+entity.float_vc:villager_16.name=石雕师
+entity.float_vc:villager_17.name=伐木工
+entity.float_vc:villager_18.name=牧羊人
+entity.float_vc:villager_19.name=园丁
+
+## Villager2 Profession Display Names (used in entity trade UI)
+entity.villager.tailor=裁缝
+entity.villager.chef=厨师
+entity.villager.engineer=工程师
+entity.villager.gardener=园丁
+entity.villager.dogwalker=遛狗师
+
+entity.float_vc:mayor.name=城市市长
+entity.float_vc:banker.name=城市银行家
+entity.float_vc:builder.name=城市建筑师
+entity.float_vc:repair.name=修复
+entity.float_vc:construct.name=建造
+entity.float_vc:elevator.name=电梯
+entity.float_vc:iron_golem.name=城市铁傀儡
+entity.float_vc:golem_chief.name=傀儡统领
+entity.float_vc:production_villager_1.name=农业中心管理员
+entity.float_vc:production_villager_2.name=采矿作业管理员
+entity.float_vc:production_villager_3.name=纺织厂管理员
+entity.float_vc:production_villager_4.name=研究实验室管理员
+entity.float_vc:production_villager_5.name=加工厂管理员
+entity.float_vc:production_villager_6.name=工艺工坊管理员
+entity.float_vc:factory_pallet.name=工厂托盘
+entity.float_vc:production_pallet.name=生产托盘
+
+## Blocks
+tile.float_vc:alchemist_tools.name=炼金术士工具
+tile.float_vc:baker_tools.name=烘焙师工具
+tile.float_vc:beekeeper_tools.name=养蜂人工具
+tile.float_vc:blacksmith_tools.name=铁匠工具
+tile.float_vc:chef_tools.name=厨师工具
+tile.float_vc:dogwalker_tools.name=遛狗师工具
+tile.float_vc:dungeoneer_tools.name=地牢探险家工具
+tile.float_vc:engineer_tools.name=工程师工具
+tile.float_vc:fisherman_tools.name=渔夫工具
+tile.float_vc:florist_tools.name=花艺师工具
+tile.float_vc:gardener_tools.name=园丁工具
+tile.float_vc:glassblower_tools.name=玻璃吹制师工具
+tile.float_vc:hunter_tools.name=猎人工具
+tile.float_vc:lumberjack_tools.name=伐木工工具
+tile.float_vc:netherologist_tools.name=下界学者工具
+tile.float_vc:shepherd_tools.name=牧羊人工具
+tile.float_vc:stonecarver_tools.name=石雕师工具
+tile.float_vc:tailor_tools.name=裁缝工具
+tile.float_vc:treasure_hunter_tools.name=寻宝猎人工具
+
+## UI Menus
+warning.float_vc:citysetup.title=发现城市
+warning.float_vc:citysetup.header=发现新城市
+warning.float_vc:citysetup.description=你发现了一座新城市！给它起一个响亮的名字吧。
+warning.float_vc:citysetup.newcityname=城市名称
+warning.float_vc:citysetup.newcitynameplaceholder=浮空城
+warning.float_vc:citysetup.citycolour=城市颜色
+
+warning.float_vc:cityinformation.title=城市信息
+warning.float_vc:cityinformation.description=查看这座城市的全部详情。
+warning.float_vc:cityinformation.cityname=§7城市名称：%s
+warning.float_vc:cityinformation.founder=§7所有者：§f%s
+warning.float_vc:cityinformation.city_size=§7城市规模：§f%s
+warning.float_vc:cityinformation.bounds=城市边界：
+warning.float_vc:cityinformation.trainstaion=火车站：
+warning.float_vc:cityinformation.hastrainstation=§a设有火车站。
+warning.float_vc:cityinformation.notrainstation=§c没有火车站。
+warning.float_vc:cityinformation.population=§7人口：§f%s
+warning.float_vc:cityinformation.interest_rate=§l利率
+warning.float_vc:cityinformation.production_plot=§l§6生产地块
+warning.float_vc:cityinformation.factories=§l§6工厂
+warning.float_vc:cityinformation.shops=§l§6商店
+warning.float_vc:cityinformation.close=关闭
+warning.float_vc:cityinformation.golems=§7城市傀儡：§f%s
+warning.float_vc:cityinformation.defense_ratio=§7防御比例：%s
+warning.float_vc:cityinformation.derelict_buildings=§7废弃建筑：§l%s
+warning.float_vc:cityinformation.safety_status=§7城市防御：§l%s
+warning.float_vc:cityinformation.overview_shops=§7商店：§f%s
+warning.float_vc:cityinformation.overview_production=§7生产设施：§f%s
+warning.float_vc:cityinformation.overview_interest_rate=§7利率：§l§f%s%%
+warning.float_vc:cityinformation.overview_factories=§7工厂：§f%s
+warning.float_vc:cityinformation.production_facility=§7设施：§f§l%s
+warning.float_vc:cityinformation.production_stage=等级：§l%s
+warning.float_vc:cityinformation.production_boosting=§7正在提升以下工厂产量：§r
+warning.float_vc:cityinformation.production_unassigned=§7尚未选择生产地块§r
+warning.float_vc:cityinformation.production_unavailable=§7无可用生产地块§r
+warning.float_vc:cityinformation.factories_none=§7未找到工厂§r
+warning.float_vc:cityinformation.interest_rates=§l§6利率详情
+warning.float_vc:cityinformation.invasion_risk=§c存在僵尸入侵风险§r
+warning.float_vc:cityinformation.shop_count=§7%s：§l§f%s
+warning.float_vc:cityinformation.stage_active=§a运行中
+warning.float_vc:cityinformation.stage_building=§e建造中
+warning.float_vc:cityinformation.stage_unassigned=§c未分配
+warning.float_vc:cityinformation.factory_operational=§a运行中
+warning.float_vc:cityinformation.factory_construction=§c建造中
+warning.float_vc:cityinformation.factory_unknown=§7未知
+warning.float_vc:cityinformation.factory_boosted= §a[已加成]§r
+warning.float_vc:cityinformation.factory_display=§7%s§r：%s
+warning.float_vc:cityinformation.factory_display_boosted=§6 %s§r：%s 
+warning.float_vc:cityinformation.derelict_penalty=§7废弃建筑惩罚：§c§l%s%%
+warning.float_vc:cityinformation.potential_rate=§7潜在利率：§a§l%s%%
+warning.float_vc:cityinformation.current_rate=§7当前利率：§e§l%s%%
+warning.float_vc:cityinformation.overview=§l§6概览
+warning.float_vc:cityinformation.defence=§l§6防御
+
+warning.float_vc:golemchief.title=傀儡统领
+warning.float_vc:golemchief.header=城市防御管理
+warning.float_vc:golemchief.description=管理城市的傀儡守卫并查看防御状态。
+warning.float_vc:golemchief.view_defense_status=查看防御状态
+warning.float_vc:golemchief.donate_for_golem=招募更多傀儡
+warning.float_vc:golemchief.back=返回
+warning.float_vc:golemchief.defense_status_title=防御状态
+warning.float_vc:golemchief.status_description=当前城市防御信息与统计数据。
+warning.float_vc:golemchief.current_defenders=当前守卫数量：
+warning.float_vc:golemchief.population=人口：
+warning.float_vc:golemchief.defense_rating=防御评级：
+warning.float_vc:golemchief.donation_title=为城市防御捐赠材料
+warning.float_vc:golemchief.donation_description=捐赠材料以生成保卫城市的铁傀儡。
+warning.float_vc:golemchief.current_status=当前防御状态：
+warning.float_vc:golemchief.donation_cost=傀儡生成费用：
+warning.float_vc:golemchief.donation_instructions=使用下方滑块捐赠材料：
+warning.float_vc:golemchief.emerald_donation=捐赠绿宝石数量
+warning.float_vc:golemchief.iron_donation=捐赠铁块数量
+warning.float_vc:golemchief.confirm_donation_title=确认捐赠
+warning.float_vc:golemchief.confirm_donation_description=请在下方确认你的捐赠详情：
+warning.float_vc:golemchief.donation_summary=捐赠摘要：
+warning.float_vc:golemchief.golems_to_spawn=将生成的傀儡数量：
+warning.float_vc:golemchief.confirm_donation=确认捐赠（%s 个傀儡）
+warning.float_vc:golemchief.cancel=取消
+warning.float_vc:golemchief.insufficient_emeralds=你的绿宝石不足！当前拥有 %s 个，试图捐赠 %s 个。
+warning.float_vc:golemchief.insufficient_iron=你的铁块不足！当前拥有 %s 个，试图捐赠 %s 个。
+warning.float_vc:golemchief.invalid_donation_amount=捐赠数量无效。每个傀儡需要恰好捐赠 10 个绿宝石和 3 个铁块。
+warning.float_vc:golemchief.no_golems_possible=材料不足，无法生成傀儡。至少需要 10 个绿宝石和 3 个铁块。
+warning.float_vc:golemchief.insufficient_space=需要至少 2 个空闲物品栏格位以处理捐赠。
+warning.float_vc:golemchief.materials_changed=你的材料数量已发生变化，请重试。
+
+## Zombie Invasion System
+warning.float_vc:invasion.warning.title=僵尸入侵警告
+warning.float_vc:invasion.warning.vulnerable=城市容易遭受僵尸袭击！
+warning.float_vc:invasion.warning.deploy_golems=请立即部署更多傀儡！
+warning.float_vc:invasion.active.title=僵尸入侵！
+warning.float_vc:invasion.active.attacking=僵尸正在袭击城市！
+warning.float_vc:invasion.active.insufficient_defense=傀儡防御不足导致了此次入侵！
+warning.float_vc:invasion.next_check=下次入侵检测：
+warning.float_vc:invasion.overdue=已超期
+warning.float_vc:invasion.protected=已免受入侵威胁
+warning.float_vc:invasion.at_risk=存在入侵风险
+
+## Safety system additions for mayor UI
+warning.float_vc:cityinformation.safety_rating=安全评级：
+warning.float_vc:cityinformation.next_safety_check=下次安全检测：
+
+warning.float_vc:golemchief.donation_success=已生成 %s 个傀儡用于保卫 %s！当前守卫总数：%s
+warning.float_vc:golemchief.error=处理你的请求时发生错误。
+warning.float_vc:golemchief.error_complete=完成捐赠时发生错误。
+warning.float_vc:golemchief.purchase=购买新傀儡
+warning.float_vc:golemchief.close=关闭
+warning.float_vc:golemchief.confirm_title=确认购买
+warning.float_vc:golemchief.confirm_purchase=确认购买
+
+warning.float_vc:trainstation.title=火车站
+warning.float_vc:trainstation.header=前往另一座城市
+warning.float_vc:trainstation.description=选择你要前往的另一座城市。
+warning.float_vc:trainstation.no_other_cities=尚未发现其他城市。发现另一座城市后，即可通过火车站在城市间往返。
+entity.float_vc:city_golem.name=城市傀儡
+warning.float_vc:ui.close=关闭
+warning.float_vc:ui.prev_page=§e◀ 上一页
+warning.float_vc:ui.next_page=§e下一页 ▶
+warning.float_vc:ui.page_indicator=§8第 %s 页 / 共 %s 页
+
+warning.float_vc:mayorui.title=城市市长
+warning.float_vc:mayorui.header=城市选项
+warning.float_vc:mayorui.description=查看或管理城市信息。
+warning.float_vc:mayorui.viewcityinformation=查看城市信息
+warning.float_vc:mayorui.restorebuildings=重置建筑
+warning.float_vc:restore.title=重置建筑
+warning.float_vc:restore.header=选择分类
+warning.float_vc:restore.description=§7将已建造的建筑还原为空地块以便建造新建筑。费用为 §a%s 个绿宝石§7。已投入的材料和已存储的产品§c不会退还§7。
+warning.float_vc:restore.pick_building=§7选择要查看并重置的建筑。
+warning.float_vc:restore.cat_factories=工厂
+warning.float_vc:restore.cat_shops=商店
+warning.float_vc:restore.cat_production=生产地块
+warning.float_vc:restore.none_found=§7此分类下没有可重置的建筑。
+warning.float_vc:restore.confirm_title=确认重置
+warning.float_vc:restore.confirm_body=§7确定要将 §6%s§7 还原为空建造地块吗？费用：§a%s 个绿宝石§7。§c已投入的材料和已存储的产品将不会退还。
+warning.float_vc:restore.confirm_yes=§a重置
+warning.float_vc:restore.confirm_no=§c取消
+warning.float_vc:restore.success=§a已将 %s 还原为空地块。与建造建筑 NPC 对话即可建造新建筑。
+warning.float_vc:restore.insufficient_emeralds=§c重置此建筑需要 %s 个绿宝石。
+warning.float_vc:restore.place_failed=§c无法重置该建筑。请确保该区域已加载并重试。
+warning.float_vc:mayorui.changecityinformation=修改城市信息
+warning.float_vc:mayorui.purchasecity=购买城市
+warning.float_vc:mayorui.sellcity=出售城市
+warning.float_vc:mayorui.upgradecity=升级城市
+warning.float_vc:mayorui.owned_by=§c所有者：%s
+
+warning.float_vc:upgrade.title=升级城市
+warning.float_vc:upgrade.city_size=§7城市规模：§f%s
+warning.float_vc:upgrade.current_level=§7当前等级：§e%s
+warning.float_vc:upgrade.next_level=§7升级至等级：§a%s
+warning.float_vc:upgrade.cost=§6升级费用：%s 个绿宝石
+warning.float_vc:upgrade.benefits=§7此次升级将带来：
+warning.float_vc:upgrade.benefit1=§7 人口上限：§e%s §7-> §a%s
+warning.float_vc:upgrade.benefit2=§7 生产地块升级
+warning.float_vc:upgrade.confirm=§a花费 %s 个绿宝石升级
+warning.float_vc:upgrade.cancel=§c取消
+warning.float_vc:upgrade.success=§a成功将 %s 升级至 %s 级！新人口上限：%s
+warning.float_vc:upgrade.error=§c尝试升级城市时发生错误。
+warning.float_vc:upgrade.error_complete=§c完成升级时发生错误。
+warning.float_vc:upgrade.insufficient_emeralds=§c绿宝石不足！你需要 %s 个绿宝石，但目前只有 %s 个。
+
+## Factory Pallet System
+warning.float_vc:factorypallet.title=工厂资源托盘
+
+warning.float_vc:productionpallet.title=生产地块托盘
+warning.float_vc:productionpallet.universal.title=通用生产托盘
+warning.float_vc:factorypallet.resource_select=选择要提取的资源
+warning.float_vc:factorypallet.withdraw_title=提取资源
+warning.float_vc:factorypallet.withdraw_amount=提取数量
+
+## Universal City Pallet System
+warning.float_vc:universalpallet.title=城市工厂产品
+warning.float_vc:universalpallet.take_all=全部拿取
+warning.float_vc:universalpallet.take_all_tooltip=从城市托盘中提取所有可用物品
+
+## Item Display Names
+item.float_vc:glass_bottle=玻璃瓶
+item.float_vc:sugar=糖
+item.float_vc:honey_bottle=蜂蜜瓶
+item.float_vc:iron_nugget=铁粒
+item.float_vc:potion=药水
+item.float_vc:cod=生鳕鱼
+item.float_vc:sand=沙子
+item.float_vc:bone_meal=骨粉
+item.float_vc:leather=皮革
+item.float_vc:bone=骨头
+item.float_vc:redstone=红石
+item.float_vc:lapis_lazuli=青金石
+item.float_vc:cooked_beef=牛排
+item.float_vc:string=线
+item.float_vc:glowstone_dust=荧石粉
+item.float_vc:cobblestone=圆石
+item.float_vc:oak_log=橡木原木
+item.float_vc:white_wool=白色羊毛
+item.float_vc:poppy=虞美人
+
+item.float_vc:settings.name=村庄与城市设置
+
+warning.float_vc:purchase.title=购买城市
+warning.float_vc:purchase.available=§e这座城市可供购买！
+warning.float_vc:purchase.price=§6购买价格：%s 个绿宝石
+warning.float_vc:purchase.benefits=§7你将成为这座城市的所有者并获得以下权限：
+warning.float_vc:purchase.benefit1=§7 城市管理选项
+warning.float_vc:purchase.benefit2=§7 修复与建造建筑和工厂
+warning.float_vc:purchase.benefit3=§7 重命名和自定义城市
+warning.float_vc:purchase.confirm=§a花费 %s 个绿宝石购买
+warning.float_vc:purchase.cancel=§c取消
+warning.float_vc:purchase.success=§a成功购买 %s！你现在是这座城市的所有者了。
+warning.float_vc:purchase.owned=§c这座城市归 %s 所有，无法购买。
+warning.float_vc:purchase.error=§c尝试购买城市时发生错误。
+warning.float_vc:purchase.error_complete=§c完成购买时发生错误。
+warning.float_vc:purchase.insufficient_emeralds=§c绿宝石不足！你需要 %s 个绿宝石，但目前只有 %s 个。
+
+warning.float_vc:sell.title=出售城市
+warning.float_vc:sell.confirm_title=确认出售城市
+warning.float_vc:sell.description=你确定要出售这座城市吗？
+warning.float_vc:sell.warning=§c警告：此操作无法撤销！
+warning.float_vc:sell.price=§6你将获得：%s 个绿宝石
+warning.float_vc:sell.consequences=§7出售后：
+warning.float_vc:sell.consequence1=§7 你将失去该城市的所有权
+warning.float_vc:sell.consequence2=§7 该城市将重新变为可购买状态
+warning.float_vc:sell.consequence3=§7 你的城市自定义设置将被保留
+warning.float_vc:sell.confirm=§c以 %s 个绿宝石出售
+warning.float_vc:sell.cancel=§a保留城市
+warning.float_vc:sell.success=§a成功出售 %s，获得 %s 个绿宝石！
+warning.float_vc:sell.error=§c尝试出售城市时发生错误。
+warning.float_vc:sell.error_complete=§c完成出售时发生错误。
+warning.float_vc:sell.insufficient_space=§c物品栏空间不足！需要 %s 个空位，但当前只有 %s 个空位。
+
+warning.float_vc:cityoptions.title=修改城市信息
+warning.float_vc:cityoptions.description=修改这座城市的详细信息。
+warning.float_vc:cityoptions.foundedby=所有者：
+warning.float_vc:cityoptions.newcityname=新城市名称：
+warning.float_vc:cityoptions.newcitynameplaceholder=浮空城
+warning.float_vc:cityoptions.citycolour=城市颜色：
+warning.float_vc:cityoptions.cannotchangecityinformation=你无法修改城市名称。
+warning.float_vc:cityoptions.cannotchangecityinformation2=只有城市所有者才能修改城市信息。
+warning.float_vc:cityoptions.particles=显示建造与修复粒子效果：
+warning.float_vc:cityoptions.private_bank=禁用公共城市银行：
+warning.float_vc:cityoptions.private_bank_tooltip=禁止其他玩家使用该城市银行
+
+warning.float_vc:elevatorui.title=摩天大楼电梯
+warning.float_vc:elevatorui.header=选择楼层
+warning.float_vc:elevatorui.description=选择要前往的楼层。
+warning.float_vc:elevatorui.already_on_floor=§a你已经在该楼层了。
+
+warning.float_vc:resetelevatorui.title=摩天大楼电梯
+warning.float_vc:resetelevatorui.header=呼叫电梯
+warning.float_vc:resetelevatorui.description=按下按钮将电梯呼叫至此楼层。
+warning.float_vc:resetelevatorui.return_to_ground_floor=呼叫电梯
+warning.float_vc:resetelevatorui.already_on_floor=§a你已经在该楼层了。
+
+warning.float_vc:bank.title=银行
+warning.float_vc:bank.description=在你的城市银行账户中存款或取款。
+warning.float_vc:bank.chooseaccount=选择账户：
+warning.float_vc:bank.interestRate=城市银行利率：§a%s%%
+
+warning.float_vc:bank.emerald=§a绿宝石
+warning.float_vc:bank.gold=§p金锭
+warning.float_vc:bank.iron=§7铁锭
+warning.float_vc:bank.diamond=§3钻石
+
+warning.float_vc:bankmanage.emerald=§a绿宝石账户
+warning.float_vc:bankmanage.gold=§p金锭账户
+warning.float_vc:bankmanage.iron=§7铁锭账户
+warning.float_vc:bankmanage.diamond=§3钻石账户
+warning.float_vc:bankmanage.none=错误：未选择账户
+warning.float_vc:bankmanage.fullinventory=§c你的物品栏已满。请先腾出空间再取款。
+warning.float_vc:bankmanage.fullinventory_adjusted=§e你的物品栏已满，仅提取了你能携带的数量。
+warning.float_vc:bankmanage.atmaxbalance=§c该账户余额已达上限。
+warning.float_vc:bankmanage.maxbalance_adjusted=§e你的存款金额已自动调整为该账户的最高限额。
+
+warning.float_vc:bankmanage.title=银行账户管理
+warning.float_vc:bankmanage.description=在你的银行账户中存款或取款。
+warning.float_vc:bankmanage.balance=§a余额：
+warning.float_vc:bankmanage.deposit=§a存款金额
+warning.float_vc:bankmanage.withdraw=§c取款金额
+warning.float_vc:bankmanage.dailyinterest=§e每日利息：
+
+warning.float_vc:bankmanage.no_gold_in_inv=§c物品栏中没有可存入的金锭。
+warning.float_vc:bankmanage.no_emeralds_in_inv=§c物品栏中没有可存入的绿宝石。
+warning.float_vc:bankmanage.no_iron_in_inv=§c物品栏中没有可存入的铁锭。
+warning.float_vc:bankmanage.no_diamond_in_inv=§c物品栏中没有可存入的钻石。
+
+warning.float_vc:bankmanage.no_gold_in_bank=§c银行账户中没有金锭。
+warning.float_vc:bankmanage.no_emeralds_in_bank=§c银行账户中没有绿宝石。
+warning.float_vc:bankmanage.no_iron_in_bank=§c银行账户中没有铁锭。
+warning.float_vc:bankmanage.no_diamond_in_bank=§c银行账户中没有钻石。
+
+warning.float_vc:bankmanage.max_emerald_balance=§c该账户的绿宝石余额已达上限。
+warning.float_vc:bankmanage.max_gold_balance=§c该账户的金锭余额已达上限。
+warning.float_vc:bankmanage.max_iron_balance=§c该账户的铁锭余额已达上限。
+warning.float_vc:bankmanage.max_diamond_balance=§c该账户的钻石余额已达上限。
+
+warning.float_vc:choosebank.title=选择城市银行
+warning.float_vc:choosebank.header=选择城市银行
+warning.float_vc:choosebank.description=选择要管理的城市银行。
+warning.float_vc:choosebank.no_cities=§c你尚未拥有任何城市。§r\n\n§7向市长购买一座城市即可使用银行服务。
+warning.float_vc:choosebank.close=§c关闭
+
+warning.float_vc:dailyreport.title=每日报告
+warning.float_vc:dailyreport.header=每日报告
+warning.float_vc:dailyreport.description=这是你的村庄与城市每日报告。
+warning.float_vc:dailyreport.totalemeraldinterest=绿宝石总利息收益：
+warning.float_vc:dailyreport.totalgoldinterest=金锭总利息收益：
+warning.float_vc:dailyreport.totalironinterest=铁锭总利息收益：
+warning.float_vc:dailyreport.totaldiamondinterest=钻石总利息收益：
+warning.float_vc:dailyreport.bestperformingcity=表现最佳的城市：
+
+warning.float_vc:constructionplot.title=建造地块
+warning.float_vc:constructionplot.header=建造摩天大楼
+warning.float_vc:constructionplot.description=选择要在此地块建造的摩天大楼与商店。
+
+warning.float_vc:constructionmaterials.title=地块建造材料
+warning.float_vc:constructionmaterials.header=建造材料
+warning.float_vc:constructionmaterials.description=投入全部所需材料以建造该摩天大楼及所选商店。
+warning.float_vc:constructionmaterials.reset_construction=§c重置建造
+warning.float_vc:constructionmaterials.reset_tooltip=§c退还所有已投入的材料并重新选择其他摩天大楼进行建造
+
+warning.float_vc:constructionmaterials.full_inventory=§c你的物品栏已满。材料已保存，请腾出物品栏空间后重试。
+
+warning.float_vc:constructionconfirm.title=确认建造摩天大楼
+warning.float_vc:constructionconfirm.header=确认建造摩天大楼
+warning.float_vc:constructionconfirm.description=确认建造此摩天大楼及所选商店。
+warning.float_vc:constructionconfirm.build_plot=§a建造摩天大楼
+
+warning.float_vc:cityoptions.random=§m随§6机§g颜§q色
+warning.float_vc:cityoptions.dark_red=§m深红色
+warning.float_vc:cityoptions.crimson=§4绯红色
+warning.float_vc:cityoptions.red=§c红色
+warning.float_vc:cityoptions.deeporange=§n深橙色
+warning.float_vc:cityoptions.orange=§6橙色
+warning.float_vc:cityoptions.gold=§p金色
+warning.float_vc:cityoptions.banana=§g香蕉黄
+warning.float_vc:cityoptions.yellow=§e黄色
+warning.float_vc:cityoptions.forest_green=§q森林绿
+warning.float_vc:cityoptions.green=§2绿色
+warning.float_vc:cityoptions.emerald=§a翠绿色
+warning.float_vc:cityoptions.turquoise=§s绿松石色
+warning.float_vc:cityoptions.cyan=§3青色
+warning.float_vc:cityoptions.aqua=§b水蓝色
+warning.float_vc:cityoptions.light_blue=§9淡蓝色
+warning.float_vc:cityoptions.blue=§1蓝色
+warning.float_vc:cityoptions.lapis=§t青金色
+warning.float_vc:cityoptions.magenta=§5品红色
+warning.float_vc:cityoptions.purple=§u紫色
+warning.float_vc:cityoptions.pink=§d粉红色
+
+## Factory UI
+warning.float_vc:factory.derelict.title=废弃工厂
+warning.float_vc:factory.construction.title=工厂建造
+warning.float_vc:factory.derelict.tooltip=你想投入多少绿宝石来修复这座工厂？
+
+## Derelict Factory UI
+warning.float_vc:factory.derelict.header=§e废弃工厂修复
+warning.float_vc:factory.derelict.description=§7这座废弃工厂需要先进行修复，之后才能用于建造。
+warning.float_vc:factory.derelict.emeralds_needed=§a所需绿宝石：§f{0}
+warning.float_vc:factory.derelict.emeralds_contributed=§a已投入绿宝石：§f{0}
+warning.float_vc:factory.derelict.emeralds_remaining=§c剩余所需绿宝石：§f{0}
+warning.float_vc:factory.derelict.you_have=§7你拥有：§f{0} 个绿宝石
+warning.float_vc:factory.derelict.complete=§a§l工厂修复完成！
+warning.float_vc:factory.derelict.convert_instruction=§7点击“提交”将此工厂转换为建造地块。
+warning.float_vc:factory.derelict.convert_toggle=§a转换为建造地块
+warning.float_vc:factory.derelict.contribute_slider=§2投入绿宝石数量
+warning.float_vc:factory.derelict.no_emeralds=§c你没有绿宝石可以投入！
+
+## Factory Construction UI
+warning.float_vc:factory.construction.header=§e工厂建造
+warning.float_vc:factory.construction.choose=§7选择要建造的工厂类型：
+warning.float_vc:factory.construction.upgrade_level=§7根据城市升级等级可建造：§f
+warning.float_vc:factory.construction.available_for_city=§7§f%s§7（当前等级：§f%s§7）可建造的工厂
+warning.float_vc:factory.construction.no_factories=§c无可用工厂
+warning.float_vc:factory.construction.no_available=§7你的城市当前升级等级暂无可建造的工厂。
+warning.float_vc:factory.construction.current_level=§7当前升级等级：§f
+warning.float_vc:factory.construction.upgrade_city=§7升级你的城市以解锁新的工厂类型！
+warning.float_vc:factory.construction.close=§c关闭
+warning.float_vc:factory.construction.cancel=§c取消
+warning.float_vc:factory.construction.future_factories=§e未来工厂（随城市升级解锁）
+warning.float_vc:factory.construction.future_factories_description=§7以下工厂将在你升级城市后陆续解锁：
+warning.float_vc:factory.construction.future_level_header=§e城市等级 %s §e工厂：
+warning.float_vc:factory.construction.enhanced_production=§a %s 工厂（+%s%% 产量）
+warning.float_vc:factory.construction.enhanced_efficiency=§7这些工厂享有 §a+%s%% 生产效率§7（来自你城市的 %s 加成）！
+warning.float_vc:factory.construction.other_factories=§e§l其他可用工厂
+warning.float_vc:factory.construction.standard_efficiency=§7标准生产效率工厂：
+warning.float_vc:factory.construction.production_plot_active=§a§l当前生产地块：§f%s
+warning.float_vc:factory.construction.production_plot_building=§e§l生产地块（建造中）：§f%s
+warning.float_vc:factory.construction.production_plot_unassigned=§7§l生产地块：§c未选择
+warning.float_vc:factory.construction.production_plot_none=§7§l生产地块：§c无可用地块
+warning.float_vc:factory.construction.production_plot_visit_manager=§7前往拜访生产地块管理员，为这座城市选择一处生产地块。
+warning.float_vc:factory.construction.production_plot_no_plot=§7这座城市没有生产地块
+warning.float_vc:factory.construction.production_plot_building_status=§7%s §e（建造中）
+warning.float_vc:factory.construction.other_factories_warning=§6 §7这些工厂为§c标准生产效率§7（未受生产地块加成）
+warning.float_vc:factory.construction.available_factories=§e§l可用工厂
+
+## Factory Messages
+warning.float_vc:factory.not_implemented=§c该等级的工厂建造器尚未实现。
+warning.float_vc:factory.completed=§a这座工厂已完工！使用 §6工厂托盘 §a收集资源。
+warning.float_vc:factory.restored=§a工厂已修复！现在可以开始建造了。
+warning.float_vc:factory.selected=§a已选择建造 {0} 工厂！
+warning.float_vc:factory.material_collection=§7再次与建筑师对话以继续收集材料。
+warning.float_vc:factory.contributed=§a成功为工厂修复投入了 {0} 个绿宝石！
+warning.float_vc:factory.restoration_complete=§a§l工厂修复完成！
+warning.float_vc:factory.convert_instruction=§e再次与建筑师对话以将其转换为建造地块。
+warning.float_vc:factory.still_needed=§7完成修复还需 {0} 个绿宝石。
+warning.float_vc:factory.not_enough_emeralds=§c你的绿宝石不足！你拥有 {0} 个，试图投入 {1} 个。
+warning.float_vc:factory.exceeds_need=§c投入数量超出剩余需求！仅需 {0} 个绿宝石。
+warning.float_vc:factory.error=§c处理投入时出错，请重试。
+
+## Factory Material Collection UI
+warning.float_vc:factory.materials.title=工厂材料收集
+warning.float_vc:factory.materials.description=§7投入材料以完成工厂建造。
+warning.float_vc:factory.materials.contributed=§a已为工厂建造投入材料！
+warning.float_vc:factory.materials.complete=§a§l所有材料已投入！工厂建造完成！
+warning.float_vc:factory.materials.complete.title=工厂准备就绪
+warning.float_vc:factory.materials.reset=§e工厂材料已重置。
+warning.float_vc:factory.choice_reset=§e工厂选择已重置。你现在可以选择其他类型的工厂。
+warning.float_vc:factory.choice_reset_with_materials=§e工厂选择已重置，材料已退还至你的物品栏。你现在可以选择其他类型的工厂。
+warning.float_vc:factory.ready_to_build=§e再次与建筑师对话以完成工厂建造。
+warning.float_vc:factory.error_no_shop_selected=§c错误：未为此工厂选择商店类型。
+warning.float_vc:factory.error_no_materials_defined=§c错误：未定义此商店类型所需的材料。
+
+## Factory Conversion Confirmation UI
+warning.float_vc:factory.conversion.title=工厂修复完成
+warning.float_vc:factory.conversion.header=§e工厂已准备好建造
+warning.float_vc:factory.conversion.description=§7这座废弃工厂已完全修复，可以转换为建造地块。
+warning.float_vc:factory.conversion.ready=§a工厂修复完成！你现在可以放置建造地块结构。
+warning.float_vc:factory.conversion.confirm=§a放置建造地块
+warning.float_vc:factory.conversion.cancel=§c取消
+warning.float_vc:factory.conversion.cancelled=§7已取消工厂转换。你可以稍后与建筑师对话再次转换。
+warning.float_vc:factory.converted_success=§a工厂已成功转换为建造地块！
+
+## Derelict Building UI
+warning.float_vc:derelict.title=废弃建筑
+warning.float_vc:derelict.header=§e废弃建筑修复
+warning.float_vc:derelict.description=§7这座废弃建筑需要先进行修复，才能重新投入使用。
+warning.float_vc:derelict.population_required=§7增加人口：§f%s
+warning.float_vc:derelict.city_at_cap=§c城市人口已达上限
+warning.float_vc:derelict.emeralds_required=§7所需绿宝石：§f%s
+warning.float_vc:derelict.complete=§a§l建筑修复完成！
+warning.float_vc:derelict.convert_instruction=§7请在下方选择修复方案。
+warning.float_vc:derelict.choose_restoration=§2选择修复方案
+warning.float_vc:derelict.no_emeralds=§c你没有绿宝石可以投入！
+warning.float_vc:derelict.contribute_slider=§2投入绿宝石数量
+warning.float_vc:derelict.contribute_tooltip=你想投入多少绿宝石来修复这座建筑？
+warning.float_vc:derelict.contributed=§a你为修复该建筑投入了 %s 个绿宝石。
+warning.float_vc:derelict.restoration_complete=§a修复完成！
+warning.float_vc:derelict.still_needed=§7完成修复还需 %s 个绿宝石。
+warning.float_vc:derelict.ready_for_restoration=§a该建筑已准备好选择修复方案！
+warning.float_vc:derelict.not_enough_emeralds=§c你的绿宝石不足！你拥有 %s 个，试图投入 %s 个。
+warning.float_vc:derelict.exceeds_need=§c最多只能再投入 %s 个绿宝石。
+warning.float_vc:derelict.error=§c处理绿宝石投入时发生错误。
+warning.float_vc:derelict.demolition_title=§c§l拆除
+warning.float_vc:derelict.demolition_warning=§c拆除将清空该区域且无法撤销！
+warning.float_vc:derelict.demolition_toggle=§4拆除建筑（免费）
+
+## Derelict Building Restoration Choice UI
+warning.float_vc:derelict.restoration_choice.title=建筑修复方案
+warning.float_vc:derelict.restoration_choice.header=§e选择建筑用途
+warning.float_vc:derelict.building_type=§6建筑类型：§f%s
+warning.float_vc:derelict.population_check_ok=§a人口检查：通过（%s + %s = %s/%s）
+warning.float_vc:derelict.population_check_exceeded=§c人口检查：超出上限（%s + %s = %s/%s）
+warning.float_vc:derelict.population_capacity_upgrade=§c这座城市的人口容量不足以修复该建筑。请升级城市以提高人口上限。
+warning.float_vc:derelict.restoration_choice.shop_available=§a这座建筑可以修复为以下商店类型：
+warning.float_vc:derelict.restoration_choice.no_shops=§7你的城市当前升级等级暂无可用商店。
+warning.float_vc:derelict.restoration_choice.empty_building=§7住宅建筑（无商店）
+warning.float_vc:derelict.shop_restored=§a已将建筑修复为 %s 商店！
+warning.float_vc:derelict.empty_restored=§a住宅建筑修复完成！
+warning.float_vc:derelict.building_restored_empty=§a%s 已成功修复！
+warning.float_vc:derelict.shop_restore_success=§a%s 已成功修复！
+warning.float_vc:derelict.penalty_reduced=§7废弃建筑惩罚：§c%s% §7-> §a%s%
+warning.float_vc:derelict.demolish_building=§4拆除建筑
+
+## Derelict Building Demolition UI
+warning.float_vc:derelict.demolish.title=拆除建筑
+warning.float_vc:derelict.demolish.confirmation_body=§c最终警告\n\n§c你即将彻底拆除这座建筑！\n\n§6建筑：§f%s\n\n§c后果：\n§c 该区域将被完全清空为空气\n§c 地面将被替换为草方块\n§c 此操作无法撤销\n§c 你不会获得任何材料返还\n\n§7你确定要继续吗？
+warning.float_vc:derelict.demolish.confirm=§a§l确认拆除
+warning.float_vc:derelict.demolish.cancel=§c§l取消并返回
+warning.float_vc:derelict.demolish.cancelled=§a已取消拆除。
+warning.float_vc:derelict.demolishing=§6正在拆除建筑……
+warning.float_vc:derelict.demolished=§a建筑已拆除，区域已清空。
+warning.float_vc:derelict.emeralds_refunded=§a已将 %s 个绿宝石退还至你的物品栏。
+warning.float_vc:derelict.structure_failed=§c结构加载失败：%s
+warning.float_vc:derelict.error_location=§c计算修复位置时出错，请重试。
+warning.float_vc:derelict.no_shop_structure=§c此建筑类型不能包含商店，或未找到对应的结构映射。
+warning.float_vc:derelict.error_restoring=§c修复建筑时出错，请重试。
+warning.float_vc:derelict.not_derelict=§c这不是一座废弃建筑。
+warning.float_vc:derelict.unknown_type=§c未知的废弃建筑类型。
+warning.float_vc:derelict.unexpected_state=§c废弃建筑状态异常。
+warning.float_vc:derelict.error_loading_ui=§c加载废弃建筑界面时出错，请重试。
+warning.float_vc:derelict.cannot_determine_type=§c错误：无法确定建筑类型。
+
+## Production Villager UI
+warning.float_vc:production.dialogue.title=生产管理员
+warning.float_vc:production.dialogue.header=§6%s 生产地块机会
+warning.float_vc:production.dialogue.manager_intro=你好！我是 §6%s 管理员§r。这处地块非常适合建造生产设施。
+warning.float_vc:production.dialogue.description=§o%s§r
+warning.float_vc:production.dialogue.benefits_header=§a该设施将为以下工厂提供加成：§r
+warning.float_vc:production.dialogue.confirm_question=§e你希望我在这里建立 %s 吗？§r
+warning.float_vc:production.build_facility=§2建造生产设施
+warning.float_vc:production.cancel=§c取消
+
+## Production Villager Factory Status
+warning.float_vc:productionvillager.built_factories=§a§l当前受益的工厂：§r
+warning.float_vc:productionvillager.available_factories=§7§l可供建造的工厂：§r
+warning.float_vc:productionvillager.no_factories=§c§l这座城市尚未建造匹配的工厂。§r
+warning.float_vc:productionvillager.affected_factories=§6§l将从该设施受益的工厂：§r
+
+## Production Facility Management UI
+warning.float_vc:production_management.title=生产设施管理
+warning.float_vc:production_management.header=§l%s§r
+warning.float_vc:production_management.facility_name=§6%s 管理§r
+warning.float_vc:production_management.facility_status=§a设施状态：§2运行中§r
+warning.float_vc:production_management.efficiency_level=§a设施等级：§e%s§r
+warning.float_vc:production_management.production_bonus=§a工厂产量加成：§e+%s%%§r
+warning.float_vc:production_management.max_level_status=§7状态：§e§l已达最高等级§r
+warning.float_vc:production_management.upgrade_available=§7状态：§a§l可升级§r
+warning.float_vc:production_management.upgrade_locked=§7状态：§c§l已锁定§r §8（需要城市等级 %s）§r
+warning.float_vc:production_management.affected_factories_header=§7该设施为以下类型的工厂提供产量加成：§r
+warning.float_vc:production_management.factory_detection_coming_soon=§7工厂检测：§e即将推出……§r\n§8正在扫描城市中的相关工厂。§r
+warning.float_vc:production_management.view_details=§2查看生产详情
+warning.float_vc:production_management.upgrade_facility=§6升级设施
+warning.float_vc:production_management.close=§c关闭
+
+## Production Details UI
+warning.float_vc:production_details.title=生产详情
+warning.float_vc:production_details.header=§l%s§r
+warning.float_vc:production_details.facility_name=§6%s - 生产详情§r
+warning.float_vc:production_details.description=§7简介：§r\n%s
+warning.float_vc:production_details.performance_header=§7当前性能：§r
+warning.float_vc:production_details.facility_level=§a设施等级：§e%s/%s§r
+warning.float_vc:production_details.production_multiplier=§a产量倍率：§e+%s%%§r
+warning.float_vc:production_details.affected_factories_list_header=§7受影响的工厂类型：§r
+warning.float_vc:production_details.factory_detection_header=§7工厂检测状态：§r
+warning.float_vc:production_details.factory_detection_status=§8正在扫描城市中兼容的工厂……§r\n§8此功能将显示当前受益于该设施的工厂。§r
+warning.float_vc:production_details.back=返回
+
+## Production Upgrade UI
+warning.float_vc:production_upgrade.title=升级生产设施
+warning.float_vc:production_upgrade.header=§l%s§r
+warning.float_vc:production_upgrade.facility_name=§6%s - 升级设施§r
+warning.float_vc:production_upgrade.max_level_reached=§c%s 已达到最高等级！§r
+warning.float_vc:production_upgrade.current_bonus=§7当前产量加成：§e+%s%%§r
+warning.float_vc:production_upgrade.current_level=§7当前等级：§e%s§r
+warning.float_vc:production_upgrade.locked_by_city_level=§c§l升级已锁定§r
+warning.float_vc:production_upgrade.city_upgrade_required=§7要升级至生产等级 §e%s§7，城市必须升级至 §e%s 级§7。§r
+warning.float_vc:production_upgrade.current_city_level=§7当前城市等级：§e%s§r
+warning.float_vc:production_upgrade.unlock_instructions=§8与市长对话升级你的城市，即可解锁此生产设施升级。§r
+warning.float_vc:production_upgrade.current_bonus_value=§7当前加成：§e+%s%%§r
+warning.float_vc:production_upgrade.next_level=§7下一等级：§e%s/%s§r
+warning.float_vc:production_upgrade.next_bonus_value=§7下一级加成：§e+%s%%§r
+warning.float_vc:production_upgrade.cost_coming_soon=§7升级费用：§6即将推出……§r
+warning.float_vc:production_upgrade.upgrade_requirements=§8设施升级将需要特定材料和绿宝石。§r
+warning.float_vc:production_upgrade.back=返回
+warning.float_vc:production_upgrade.upgrade_now=§2立即升级
+
+## Production Upgrade Emerald Contribution UI
+warning.float_vc:production_upgrade.emerald_contribution_title=投入绿宝石以升级
+warning.float_vc:production_upgrade.facility_info=§6%s 设施升级§r
+warning.float_vc:production_upgrade.upgrade_progress=§7升级进度：§e%s/%s 绿宝石§r
+warning.float_vc:production_upgrade.emeralds_remaining=§7还需绿宝石：§c%s§r
+warning.float_vc:production_upgrade.player_emeralds=§7你的绿宝石：§a%s§r
+warning.float_vc:production_upgrade.bonus_info=§7产量加成：§e+%s%% -> +%s%%§r
+warning.float_vc:production_upgrade.contribute_emeralds=§6投入绿宝石数量
+warning.float_vc:production_upgrade.upgrade_cost=§7升级费用（%s 级 -> %s 级）：§e%s 个绿宝石§r
+warning.float_vc:production_upgrade.upgrade_cost_paid=§7已支付升级费用：§e%s 个绿宝石§r
+
+## Production Upgrade Confirmation UI
+warning.float_vc:production_upgrade.confirmation_title=确认升级生产设施
+warning.float_vc:production_upgrade.ready_to_upgrade=§a%s 已准备好升级！§r
+warning.float_vc:production_upgrade.upgrade_summary=§7正在从 %s 级升级至 %s 级§r
+warning.float_vc:production_upgrade.bonus_upgrade=§7产量加成：§e+%s%% -> +%s%%§r
+warning.float_vc:production_upgrade.confirm_warning=§8此操作将用升级后的版本替换当前结构。§r
+warning.float_vc:production_upgrade.confirm_upgrade=§2确认升级
+warning.float_vc:production_upgrade.cancel=§c取消
+
+## Tutorial System
+warning.float_vc:tutorial.main.title=村庄与城市菜单
+warning.float_vc:tutorial.main.description=欢迎来到村庄与城市！选择一个版块以详细了解本模组。
+warning.float_vc:tutorial.main.how_to_play=玩法指南
+warning.float_vc:tutorial.main.addon_settings=模组设置
+warning.float_vc:tutorial.main.remote_city_management=远程城市管理
+
+warning.float_vc:tutorial.how_to_play.title=玩法指南
+warning.float_vc:tutorial.how_to_play.description=了解村庄与城市的方方面面。
+warning.float_vc:tutorial.how_to_play.getting_started=新手入门
+warning.float_vc:tutorial.how_to_play.cities=城市
+warning.float_vc:tutorial.how_to_play.construction=建造
+warning.float_vc:tutorial.how_to_play.factories=工厂
+warning.float_vc:tutorial.how_to_play.banking=银行
+warning.float_vc:tutorial.how_to_play.villagers=村民
+warning.float_vc:tutorial.how_to_play.back=返回
+
+warning.float_vc:tutorial.getting_started.title=新手入门
+warning.float_vc:tutorial.getting_started.content=§6欢迎来到村庄与城市！§r\n\n本模组用充满活力的大型动态城市重塑了 Minecraft 的村庄体验。\n\n§2核心特色：§r\n §a探索并购买城市§r\n §a建造摩天大楼、商店与工厂§r\n §a管理村民人口§r\n §a使用完善的银行系统§r\n §a与全新职业的村民交易§r\n\n§2入门步骤：§r\n1. §7探索世界，寻找自然生成的城市§r\n2. §7使用绿宝石购买一座城市§r\n3. §7开始投入资源，建设并发展你的城市§r\n4. §7妥善管理城市经济与人口§r\n5. §7打造你世界中最繁荣的城市！§r
+warning.float_vc:tutorial.getting_started.next_steps=下一步
+warning.float_vc:tutorial.getting_started.back=返回
+
+## Cities Tutorial
+warning.float_vc:tutorial.cities.title=城市教程
+warning.float_vc:tutorial.cities.content=§6全面了解村庄与城市中的城市系统！§r\n\n城市是本模组的核心玩法。\n\n§2选择一个主题以了解更多：§r
+warning.float_vc:tutorial.cities.finding_cities=寻找城市与城市规模
+warning.float_vc:tutorial.cities.purchasing=购买城市
+warning.float_vc:tutorial.cities.upgrading=升级城市
+warning.float_vc:tutorial.cities.management=城市管理
+warning.float_vc:tutorial.cities.back=返回
+warning.float_vc:tutorial.cities.back_to_cities=返回城市教程
+
+warning.float_vc:tutorial.cities.finding.title=寻找城市与城市规模
+warning.float_vc:tutorial.cities.finding.content=§6如何寻找城市§r\n\n§2世界生成：§r\n城市在世界创建时通过先进的拼图方块技术程序化生成，自然融入地形之中。\n\n§2定位城市：§r\n §7探索主世界以发现城市§r\n §7留意远处高耸的摩天大楼§r\n §7每座城市的市长都位于城市中心§r\n\n§2城市规模：§r\n如同现实世界，每座城市各不相同。探索时你会遇到不同规模的城市，规模越大的城市拥有越高的摩天大楼和更广阔的发展潜力。§r\n §a小型城市§r - 基础人口 50，购买费用 20 个绿宝石\n §e中型城市§r - 基础人口 150，购买费用 50 个绿宝石\n §6大型城市§r - 基础人口 300，购买费用 75 个绿宝石\n §c特大城市§r - 基础人口 400，购买费用 100 个绿宝石\n\n§2小贴士：§r\n §7规模更大的城市拥有更多商店类型§r\n §7规模更大的城市提供更多自定义与建设选项§r\n §7在购买和投资城市前，建议先考量地理位置与规模§r
+
+warning.float_vc:tutorial.cities.purchasing.title=购买城市
+warning.float_vc:tutorial.cities.purchasing.content=§6如何购买城市§r\n\n§2初始归属：§r\n初次发现的城市处于无主状态，你可以使用绿宝石将其买下。\n\n§2购买流程：§r\n1. §7在城市中心找到市长§r\n2. §7与市长交互打开城市选项§r\n3. §7如果该城市可供购买，选择“购买城市”§r\n4. §7支付所需绿宝石确认购买§r\n\n§2购买费用：§r\n §a小型城市§r - 20 个绿宝石\n §e中型城市§r - 50 个绿宝石\n §6大型城市§r - 75 个绿宝石\n §c特大城市§r - 100 个绿宝石\n\n§2购买后可获得：§r\n §a完整的城市所有权与管理权§r\n §a解锁全部城市功能§r\n §a自动开通银行账户§r\n §a升级与扩建城市的能力§r\n\n§2购买条件：§r\n §7拥有足够的绿宝石§r\n §7该城市未被其他玩家拥有§r
+
+warning.float_vc:tutorial.cities.upgrading.title=升级城市
+warning.float_vc:tutorial.cities.upgrading.content=§6城市升级系统§r\n\n§2升级收益：§r\n升级城市可以提高城市人口上限，从而解锁更多建造空间。\n\n§2升级费用：§r\n §7每次升级均需 50 个绿宝石§r\n §7每座城市最高可升级至 6 级§r\n\n§2每次升级增加的人口上限：§r\n §a小型城市§r - 每次升级 +10 人口\n §e中型城市§r - 每次升级 +25 人口\n §6大型城市§r - 每次升级 +40 人口\n §c特大城市§r - 每次升级 +60 人口\n\n§2工厂与生产地块解锁：§r\n升级城市还会解锁更高等级的工厂及生产地块升级权限。
+
+warning.float_vc:tutorial.cities.management.title=城市管理
+warning.float_vc:tutorial.cities.management.content=§6管理你的城市§r\n\n§2核心管理领域：§r\n\n§2人口管理：§r\n §7随时关注当前人口与人口上限§r\n §7建造新的摩天大楼需要当前人口低于人口上限§r\n §7人口越多，所需的城市铁傀儡守卫也越多§r\n\n§2经济管理：§r\n §7城市银行直接与城市人口挂钩§r\n §7利率会随人口增长而提升§r\n §7铁锭、金锭、钻石和绿宝石银行账户均按城市人口赚取利息§r\n\n§2建造管理：§r\n §7合理规划建造地块§r\n §7留意建筑的人口需求§r\n §7平衡搭配商店、工厂与生产地块§r\n\n§2城市信息：§r\n §7通过市长查看§r\n §7查看人口、银行与生产情况§r\n §7跟踪城市升级进度§r\n\n§2出售城市：§r\n §7城市可以出售§r\n §7出售价格取决于城市当前价值与升级等级§r
+
+## Construction Tutorial
+warning.float_vc:tutorial.construction.title=建造教程
+warning.float_vc:tutorial.construction.content=§6了解村庄与城市中的建造系统！§r\n\n通过建造系统，你可以修建摩天大楼、商店和工厂。\n\n§2选择一个主题以了解更多：§r
+warning.float_vc:tutorial.construction.plots=建造地块
+warning.float_vc:tutorial.construction.materials=投入建造材料
+warning.float_vc:tutorial.construction.building=建造流程
+warning.float_vc:tutorial.construction.skyscrapers=摩天大楼类型
+warning.float_vc:tutorial.construction.back=返回
+warning.float_vc:tutorial.construction.back_to_construction=返回建造教程
+
+warning.float_vc:tutorial.construction.plots.title=建造地块
+warning.float_vc:tutorial.construction.plots.content=§6建造地块系统§r\n\n§2寻找地块：§r\n城市各处分布着建造地块，地块入口处都会站着一位建筑师。\n\n§2地块类型：§r\n §a住宅§r - 小型郊区建筑\n §e小型摩天大楼§r - 紧凑型商业建筑\n §6中型摩天大楼§r - 中型商住两用建筑\n §c大型摩天大楼§r - 大型商业综合体\n\n§2人口要求：§r\n建造新建筑时，每栋建筑都需要一定数量的村民。因此建造前，你的城市总人口必须低于当前人口上限。§r\n §a住宅§r - 需要 2 名村民\n §e小型摩天大楼§r - 需要 3 名村民\n §6中型摩天大楼§r - 需要 5 名村民\n §c大型摩天大楼§r - 需要 10 名村民\n\n
+
+warning.float_vc:tutorial.construction.materials.title=投入建造材料
+warning.float_vc:tutorial.construction.materials.content=§6投入建造材料§r\n\n§2材料需求：§r\n每种建筑类型都需要特定的建造材料。\n\n§2常见材料：§r\n §7橡木原木§r - 基础建材\n §7圆石§r - 地基与主体结构\n §7玻璃§r - 窗户与装饰\n §7专用物品§r - 因商店类型而异\n\n§2投入步骤：§r\n1. §7与建筑师交互§r\n2. §7选择要建造的建筑类型§r\n3. §7查看所需材料清单§r\n4. §7通过滑块投入材料§r\n5. §7材料全部投入后即可开工建造§r\n\n§2小贴士：§r\n §7建议提前备好材料§r\n §7不同商店需要不同的专用物品§r\n §7建筑越大，所需材料越多§r
+
+warning.float_vc:tutorial.construction.building.title=建造流程
+warning.float_vc:tutorial.construction.building.content=§6建造流程§r\n\n§2三阶段流程：§r\n\n§21. 选择方案：§r\n §7与建筑师交互§r\n §7从可用选项中选择建筑类型§r\n\n§22. 投入材料：§r\n §7查看所需材料§r\n §7通过滑块投入物品§r\n §7随时查看材料收集进度§r\n\n§23. 确认建造：§r\n §7最终核对建筑详情§r\n §7确认建造位置§r\n §7建筑将自动落成§r\n\n§2注意事项：§r\n §7必须按顺序完成各阶段§r\n §7如果改变主意，已投入的材料可以退还§r\n §7建筑落成后，该建造地块与建筑师将不再可用§r
+
+warning.float_vc:tutorial.construction.skyscrapers.title=摩天大楼类型
+warning.float_vc:tutorial.construction.skyscrapers.content=§6摩天大楼类型§r\n\n§2SC1 摩天大楼：§r\n §7现代玻璃与钢铁风格§r\n §7提供中型与大型规格§r\n §a可选商店：§r\n  - 下界学者\n  - 石雕师\n  - 伐木工\n  - 玻璃吹制师\n  - 花艺师\n  - 猎人\n\n§2SC2 摩天大楼：§r\n §7工业与商业风格§r\n §7提供中型与大型规格§r\n §7适合专业商铺§r\n §a可选商店：§r\n  - 铁匠\n  - 医生\n  - 渔夫\n\n§2SC3 摩天大楼：§r\n §7商住混合风格§r\n §7提供中型与大型规格§r\n §7包含商铺区与公寓区§r\n §a可选商店：§r\n  - 炼金术士\n  - 烘焙师\n  - 养蜂人\n  - 遛狗师\n  - 工程师\n\n§2SC4 摩天大楼：§r\n §7豪华高层建筑风格§r\n §7目前仅提供中型规格§r\n §7外观与配置高端大气§r\n §a可选商店：§r\n  - 寻宝猎人\n  - 厨师\n  - 裁缝\n\n§2住宅地块（H3）：§r\n §7小型郊区住宅§r\n §a可选商店：§r\n  - 牧羊人\n  - 园丁\n\n§2选择建议：§r\n §7结合城市整体风貌挑选§r\n §7注意地块尺寸限制§r\n §7根据商店用途匹配建筑§r
+
+## Factories Tutorial
+warning.float_vc:tutorial.factories.title=工厂教程
+warning.float_vc:tutorial.factories.content=§6了解工厂系统！§r\n\n工厂能够为本地商店提供加成，并为你的城市源源不断地生产资源。\n\n§2选择一个主题以了解更多：§r
+warning.float_vc:tutorial.factories.types=工厂类型
+warning.float_vc:tutorial.factories.restoration=工厂修复
+warning.float_vc:tutorial.factories.production=生产设施
+warning.float_vc:tutorial.factories.pallets=工厂生产
+warning.float_vc:tutorial.factories.back=返回
+warning.float_vc:tutorial.factories.back_to_factories=返回工厂教程
+
+warning.float_vc:tutorial.factories.types.title=工厂类型
+warning.float_vc:tutorial.factories.types.content=§6工厂类型§r\n\n§2废弃工厂：§r\n §7散布在城市各处的破损工厂§r\n §7需要投入绿宝石进行修复§r\n §7修复需花费 50 个绿宝石§r\n §7修复后将转换为可建造地块§r\n\n§2工厂建造地块：§r\n §7可直接用于建造工厂的地块§r\n §7无需修复§r\n §7直接选择工厂类型即可建造§r\n\n§2可用工厂类型：§r\n §a炼金术士工厂§r - 药水与魔法物品\n §e烘焙师工厂§r - 食物与烘焙食品\n §6养蜂人工厂§r - 蜂蜜与蜂产品\n §7铁匠工厂§r - 工具与武器\n §c医生工厂§r - 治疗物品与医疗服务\n §b渔夫工厂§r - 鱼类与水产资源\n §5玻璃吹制师工厂§r - 玻璃与装饰品\n §2花艺师工厂§r - 花卉与植物\n §8猎人工厂§r - 皮革与狩猎物资\n §9遛狗师工厂§r - 宠物照料用品\n §4工程师工厂§r - 红石与机械物品\n §c寻宝猎人工厂§r - 稀有与贵重物品\n §6厨师工厂§r - 熟食与佳肴\n §d裁缝工厂§r - 服饰与纺织品\n §5下界学者工厂§r - 下界材料\n §7石雕师工厂§r - 石材与建筑材料\n §2伐木工工厂§r - 木材与林业产品\n §f牧羊人工厂§r - 羊毛与畜牧产品\n §a园丁工厂§r - 种子与农业物品
+
+warning.float_vc:tutorial.factories.restoration.title=工厂修复
+warning.float_vc:tutorial.factories.restoration.content=§6工厂修复流程§r\n\n§2寻找废弃工厂：§r\n §7寻找破损的工厂建筑§r\n §7与建筑师交互§r\n §7查看修复要求§r\n\n§2修复步骤：§r\n1. §7通过滑块界面投入绿宝石§r\n2. §7查看资金筹集进度§r\n3. §7筹满后自动完成修复§r\n\n§2修复之后：§r\n §7废弃工厂将变为工厂建造地块§r\n §7解锁全部工厂选择§r\n §7获得更强的生产能力§r\n §7随后按正常流程投入材料建造即可§r
+
+warning.float_vc:tutorial.factories.production.title=生产设施
+warning.float_vc:tutorial.factories.production.content=§6生产设施§r\n\n每座城市在市中心附近都拥有 1 处生产地块区域。\n该区域最初会有 6 位生产管理员，希望在此建立各自的生产设施。\n与对应的管理员对话，即可选择你想在城市中建立的生产设施。§r\n\n§2生产地块类型：§r\n §a采石场§r - 提升采矿类工厂产量\n §c下界传送门§r - 强化下界相关生产\n §2温室§r - 提升农业设施效率\n §6农场§r - 提升食品与畜牧生产\n §e林地营地§r - 强化林业作业\n §5地牢§r - 提升特殊专业服务\n\n§2工厂加成：§r\n §7生产设施会为城内对应的工厂提供产量加成§r\n §7升级生产设施可进一步提高工厂产量加成§r
+
+warning.float_vc:tutorial.factories.pallets.title=工厂生产
+warning.float_vc:tutorial.factories.pallets.content=§6工厂生产§r\n\n§2资源产出：§r\n运行中的工厂会随时间在托盘上自动产出资源。\n\n§2托盘机制：§r\n §7每种工厂产出特定物品§r\n §7资源自动累积§r\n §7存在最大存储上限§r\n\n§2收集资源：§r\n1. §7在装卸区找到工厂托盘§r\n2. §7与之交互打开提取窗口§r\n3. §7选择要提取的物品数量§r\n\n§2经营小贴士：§r\n §7定期收取资源以防达到存储上限§r\n §7不同工厂产出不同物品§r\n §7生产速率受城市生产设施影响§r\n §7升级工厂可提高存储容量上限§r
+
+## Banking Tutorial
+warning.float_vc:tutorial.banking.title=银行教程
+warning.float_vc:tutorial.banking.content=§6了解银行系统！§r\n\n银行系统可为你的资产提供安全存储，并随时间不断产生利息收益。\n\n§2选择一个主题以了解更多：§r
+warning.float_vc:tutorial.banking.accounts=银行账户
+warning.float_vc:tutorial.banking.interest=利息系统
+warning.float_vc:tutorial.banking.transactions=存取款操作
+warning.float_vc:tutorial.banking.reports=每日报告
+warning.float_vc:tutorial.banking.back=返回
+warning.float_vc:tutorial.banking.back_to_banking=返回银行教程
+
+warning.float_vc:tutorial.banking.accounts.title=银行账户
+warning.float_vc:tutorial.banking.accounts.content=§6银行账户系统§r\n\n§2账户类型：§r\n §a绿宝石账户§r - 存入绿宝石赚取利息\n §6金锭账户§r - 存入金锭赚取利息\n §7铁锭账户§r - 存入铁锭赚取利息\n §b钻石账户§r - 存入钻石赚取利息\n\n§2账户特性：§r\n §7每座城市拥有独立账户§r\n §7每位玩家拥有专属账户§r\n §7独立统计余额与利息§r\n §7账户余额上限取决于城市规模§r\n\n§2账户上限：§r\n §a小型城市§r - 每个账户最高 100\n §e中型城市§r - 每个账户最高 250\n §6大型城市§r - 每个账户最高 500\n §c特大城市§r - 每个账户最高 1000\n\n§2使用方法：§r\n §7在城市银行中与银行家交互§r\n §7选择城市与账户类型§r\n §7存入或提取对应货币§r
+
+warning.float_vc:tutorial.banking.interest.title=利息系统
+warning.float_vc:tutorial.banking.interest.content=§6银行利息系统§r\n\n每座城市的账户余额都会随时间赚取利息。城市利率由当前人口与升级等级决定。§r\n\n§2基础日利率：§r\n §a小型城市§r - 每日 1.0% 基础利率\n §e中型城市§r - 每日 1.2% 基础利率\n §6大型城市§r - 每日 1.5% 基础利率\n §c特大城市§r - 每日 2.0% 基础利率\n\n§2人口倍率：§r\n §7利率随城市人口增加而提升§r\n §7人口达到 200+ 时最高可达 2.0 倍倍率§r\n\n§2理财策略：§r\n §7城市越大，基础利率越高§r\n §7发展人口以获取更高利率倍率§r\n §7升级城市以提升利率§r\n §7利用多种账户分散投资§r
+
+warning.float_vc:tutorial.banking.transactions.title=存取款操作
+warning.float_vc:tutorial.banking.transactions.content=§6银行存取款操作§r\n\n§2存款流程：§r\n1. §7在物品栏中携带货币物品§r\n2. §7打开银行账户界面§r\n3. §7使用存款滑块选择金额§r\n4. §7物品将从物品栏中扣除§r\n5. §7账户余额立即更新§r\n\n§2取款流程：§r\n1. §7确保账户余额充足§r\n2. §7检查物品栏是否有足够空位§r\n3. §7使用取款滑块选择金额§r\n4. §7物品将发放至你的物品栏§r\n5. §7账户余额相应减少§r\n\n
+
+warning.float_vc:tutorial.banking.reports.title=每日银行报告
+warning.float_vc:tutorial.banking.reports.content=§6每日银行报告§r\n\n§2发送时间：§r\n §7每个 Minecraft 游戏日发送一次报告§r\n §7与利息结算同步触发§r\n\n§2报告内容：§r\n §7所有账户赚取的利息收益§r\n §7当前账户余额§r\n §7利率相关信息§r\n §7账户收益表现汇总§r\n\n
+
+## Villagers Tutorial
+warning.float_vc:tutorial.villagers.title=村民教程
+warning.float_vc:tutorial.villagers.content=§6了解村庄与城市中的村民！§r\n\n村民是城市的核心，为你带来人口、交易与经济活力。\n\n§2选择一个主题以了解更多：§r
+warning.float_vc:tutorial.villagers.professions=村民职业
+warning.float_vc:tutorial.villagers.trading=交易系统
+warning.float_vc:tutorial.villagers.population=铁傀儡城市守卫
+warning.float_vc:tutorial.villagers.management=村民管理
+warning.float_vc:tutorial.villagers.back=返回
+warning.float_vc:tutorial.villagers.back_to_villagers=返回村民教程
+
+warning.float_vc:tutorial.villagers.professions.title=村民职业
+warning.float_vc:tutorial.villagers.professions.content=§6村民职业§r\n\n§219 种独特职业：§r\n\n §a炼金术士§r - 药水与魔法物品\n §e烘焙师§r - 食物与烘焙食品\n §6养蜂人§r - 蜂蜜与蜂产品\n §7铁匠§r - 工具与武器\n §c医生§r - 治疗物品与医疗服务\n §b渔夫§r - 鱼类与水产资源\n §5玻璃吹制师§r - 玻璃与装饰品\n §2花艺师§r - 花卉与植物\n §8猎人§r - 皮革与狩猎物资\n §9遛狗师§r - 宠物照料用品\n §4工程师§r - 红石与机械物品\n §c寻宝猎人§r - 稀有与贵重物品\n §6厨师§r - 熟食与佳肴\n §d裁缝§r - 服饰与纺织品\n §5下界学者§r - 下界材料\n §7石雕师§r - 石材与建筑材料\n §2伐木工§r - 木材与林业产品\n §f牧羊人§r - 羊毛与畜牧产品\n §a园丁§r - 种子与农业物品\n\n§2职业特色：§r\n §7每种职业都拥有专属交易与特长§r\n §7村民会根据城内已有商店自动生成§r\n §7拥有 5 级交易进阶体系§r\n §7每种职业提供专属物品与资源§r\n§7无业村民靠近任意专属职业方块时，即可转职为对应职业。§r\n 
+
+warning.float_vc:tutorial.villagers.trading.title=交易系统
+warning.float_vc:tutorial.villagers.trading.content=§6村民交易系统§r\n\n§2村民会交易与其职业相关的物品。\n\n §6升级交易选项§r\n §7升级工厂以强化村民的交易列表§r\n §7更高等级的工厂会解锁更优质的交易§r\n §7仅当村民位于建有对应工厂的城市中时，其交易才会升级§r\n\n
+
+warning.float_vc:tutorial.villagers.population.title=铁傀儡城市守卫
+warning.float_vc:tutorial.villagers.population.content=§6铁傀儡城市守卫§r\n\n§2城市铁傀儡：§r\n §7保护村民免受敌对生物袭击§r\n §7村民越多，所需的城市铁傀儡也越多§r\n\n§2人口防卫：§r\n §7每座城市都需要达到最低铁傀儡数量才能确保人口安全§r\n §7人口越多，需要部署更多傀儡维持安全§r\n §7向城市铁傀儡统领捐赠材料即可建造新的傀儡§r\n\n§2小贴士：§r\n §7确保你的城市拥有足够的傀儡守卫§r\n §7随时关注人口增长并及时补充傀儡数量§r
+
+warning.float_vc:tutorial.villagers.management.title=村民管理
+warning.float_vc:tutorial.villagers.management.content=§6村民管理§r\n\n§2吸引村民：§r\n §7建造商店以吸引特定职业的村民§r\n §7修建住宅以促进人口增长§r\n §7为城市提供良好的经济机会§r\n §7维持安全宜居的城市环境§r\n\n§2村民生成：§r\n §7在城市中自动生成§r\n §7根据商店与职业方块分配职业§r\n §7包含随机与独具特色的村民外观§r\n §7与城市发展紧密结合§r\n\n§2人口增长：§r\n §7建筑越多，村民越多§r\n §7升级城市以提高人口上限§r\n §7合理平衡各类职业比例§r\n §7注重城市布局与交通便利性§r\n\n§2村民作用：§r\n §7交易获取各类资源与物品§r\n §7带动经济活力与绿宝石流通§r\n §7营造生机勃勃的城市氛围§r\n §7提供各职业专属收益§r\n\n§2管理小贴士：§r\n §7合理规划商店与工厂类型§r\n §7关注人口与容量的平衡§r\n §7保持多元化的职业组合§r\n §7善用城市升级来提高人口上限§r
+
+## Settings UI
+warning.float_vc:settings.main_title=村庄与城市设置
+warning.float_vc:settings.main_body=配置你的村庄与城市游玩体验，并查看城市信息。
+warning.float_vc:settings.quick_start=新手入门
+warning.float_vc:settings.quick_start_title=新手入门
+warning.float_vc:settings.quick_start_body=欢迎！这份简短的指南将帮助你开启第一座城市的建设之旅。
+warning.float_vc:settings.quick_start_description=先阅读入门概览，寻找附近的城市，随后可打开百科查看更多进阶技巧。
+warning.float_vc:settings.quick_start_overview=入门概览
+warning.float_vc:settings.quick_start_overview_title=入门概览
+warning.float_vc:settings.quick_start_overview_body=§6欢迎来到村庄与城市！§r\n\n§7投资、规划、建造，见证你的每一座城市茁壮成长！§r\n\n§2在村庄与城市中你可以做什么§r\n §7在世界中探索城市并将其收入囊中。§r\n §7建造住宅、商店和工厂，发展人口与经济。§r\n §7修复破损建筑，让你的城市更加高效繁华。§r\n §7收集资源、与村民交易，一步步建设你的城市。§r\n §7用城市傀儡守护居民，抵御僵尸入侵。§r\n\n§2你的初期目标§r\n§e1) 寻找一座城市§r\n §7使用本书中的“定位最近的城市”功能，获取指定规模城市的地图。§r\n §7前往该处并探索市中心。§r\n\n§e2) 拜访市长§r\n §7市长会显示城市归属。如果处于无主状态，你可以用绿宝石购买。§r\n\n§e3) 开始建设城市§r\n §7建造或修复建筑以增加人口容量。§r\n §7人口越多，城市就越繁华、越有价值。§r\n §7选择一处生产地块以加速资源产出。§r\n §7通过每座城市地下的火车站在不同城市间快速往返。§r\n\n§2建筑与资源的运作方式§r\n §7工厂会随时间持续产出实用物品。§r\n §7在每座城市中心的资源收集点领取工厂产物。§r\n §7银行支持存入绿宝石、金锭和铁锭，每天赚取利息。§r\n\n§2生产地块（大幅提升资源产量）§r\n §7生产地块是辅助型设施，能为对应工厂提供产量加成。§r\n §7选对生产地块能让整座城市发展得更快。§r\n\n§2废弃建筑（为什么要修复它们）§r\n §7废弃建筑是城市中荒废的建筑，可用绿宝石进行修复。§r\n §7修复或拆除它们可腾出可用空间，并消除城市惩罚。§r\n §7修复废弃建筑是前期提升城市实力最快的方法之一。§r\n\n§2村民与安全§r\n §7随着城市发展，更多村民将迁入并在商店工作。§r\n §7城市傀儡能保护村民免受危险。§r\n §7防御越强，夜间遭遇僵尸袭击的风险就越低。§r\n\n§2新手实用建议§r\n §7探索时随身携带绿宝石、食物和基础工具。§r\n §7经常查看城市信息，了解下一步最适合升级的内容。§r\n §7如果觉得资源产出较慢，给工厂一点时间并升级生产地块。§r\n\n§7想了解完整细节？随时可从本菜单打开百科。§r
+warning.float_vc:settings.quick_start_locate=定位最近的城市
+warning.float_vc:settings.quick_start_located=§a城市搜索完成！请查看上方结果并按坐标前往。
+warning.float_vc:settings.quick_start_no_thanks=§c不用了，我自己找
+warning.float_vc:settings.quick_start_no_city=§c附近未找到城市。探索世界以发现更多城市吧！
+warning.float_vc:settings.quick_start_teleported=§a欢迎来到你的第一座城市！尽情探索吧！
+warning.float_vc:settings.quick_start_declined=§e快速入门已完成。祝你探索愉快！
+warning.float_vc:settings.view_cities=城市信息
+warning.float_vc:settings.settings=模组设置
+warning.float_vc:settings.settings_title=村庄与城市设置
+warning.float_vc:settings.disable_particles=禁用粒子效果
+warning.float_vc:settings.disable_invasions=禁用僵尸入侵
+warning.float_vc:settings.enable_private_banks=启用私人银行
+warning.float_vc:settings.particles_tooltip=禁用城市中的所有粒子效果
+warning.float_vc:settings.invasions_tooltip=当城市傀儡数量不足时，禁用僵尸入侵
+warning.float_vc:settings.private_banks_tooltip=允许非城市所有者在所有城市银行开设账户
+warning.float_vc:settings.confirmation_title=设置已更新
+warning.float_vc:settings.particles_disabled=§c粒子效果已禁用。
+warning.float_vc:settings.particles_enabled=§a粒子效果已启用。
+warning.float_vc:settings.particles_updated=§a粒子效果：%s
+warning.float_vc:settings.invasions_updated=§a僵尸入侵：%s
+warning.float_vc:settings.private_banks_updated=§a私人银行：%s
+warning.float_vc:settings.back_to_settings=返回设置
+warning.float_vc:settings.back_to_main=返回主菜单
+warning.float_vc:settings.cities_title=当前城市
+warning.float_vc:settings.cities_placeholder=城市查看功能将在未来版本中实现。
+warning.float_vc:settings.closest_cities=最近的城市
+warning.float_vc:settings.wiki=百科
+warning.float_vc:settings.wiki_title=村庄与城市百科
+warning.float_vc:settings.cities_body=在下方选择一座城市以查看详细信息：
+warning.float_vc:settings.cities_empty=尚未发现任何城市。探索世界以寻找城市吧！
+warning.float_vc:settings.city_details_title=城市详情
+warning.float_vc:settings.back_to_cities=返回城市列表
+warning.float_vc:settings.close=§c关闭
+warning.float_vc:settings.waypoints=城市路径点
+warning.float_vc:settings.waypoints_title=定位栏路径点
+warning.float_vc:settings.waypoints_body=§7你当前激活的城市路径点。选择任意一项即可将其从定位栏中移除。
+warning.float_vc:settings.waypoints_empty=§7你目前没有激活的路径点。使用“添加路径点”将已发现的城市固定到定位栏上。
+warning.float_vc:settings.waypoints_add=§a添加路径点
+warning.float_vc:settings.back_to_waypoints=返回路径点
+warning.float_vc:settings.waypoints_add_title=添加路径点
+warning.float_vc:settings.waypoints_add_body=§7选择一座已发现的城市，将其固定到你的定位栏上。
+warning.float_vc:settings.waypoints_add_empty=§7没有可添加的城市。去发现更多城市，或你已将所有城市全部固定。
+warning.float_vc:settings.waypoints_find_cities=§a寻找城市
