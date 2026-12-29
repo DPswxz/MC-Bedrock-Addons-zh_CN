@@ -1,10 +1,10 @@
 # Minecraft 基岩版附加包简体中文汉化
 
-**Localization_zh_CN v2.3.13** · 收录 **33** 个模组 · 累计 **52,819** 条词条
+**Localization_zh_CN v2.3.14** · 收录 **34** 个模组 · 累计 **53,008** 条词条
 
 这里收录了物品和生物名称、任务提示、角色对白、字幕与游戏指南。译文沿用 Minecraft 简体中文版的常用术语，也会根据角色口吻和游戏场景调整表达。
 
-[**下载汉化包 v2.3.13（.mcpack）**](https://github.com/DPswxz/MC-Bedrock-Addons-zh_CN/releases/download/v2.3.13/Localization_zh_CN_v2.3.13.mcpack) · [全部版本](https://github.com/DPswxz/MC-Bedrock-Addons-zh_CN/releases) · [翻译说明](#翻译说明) · [支持模组](#支持模组)
+[**下载汉化包 v2.3.14（.mcpack）**](https://github.com/DPswxz/MC-Bedrock-Addons-zh_CN/releases/download/v2.3.14/Localization_zh_CN_v2.3.14.mcpack) · [全部版本](https://github.com/DPswxz/MC-Bedrock-Addons-zh_CN/releases) · [翻译说明](#翻译说明) · [支持模组](#支持模组)
 
 ## 翻译说明
 
@@ -27,7 +27,7 @@
 
 ## 安装与使用
 
-1. 下载上方的 `Localization_zh_CN_v2.3.13.mcpack`，用 Minecraft 基岩版打开，等待导入完成。
+1. 下载上方的 `Localization_zh_CN_v2.3.14.mcpack`，用 Minecraft 基岩版打开，等待导入完成。
 2. 打开世界设置，在“资源包”中激活 `Localization_zh_CN`，将它移到对应模组的资源包上方。
 3. 确认已启用原模组，将游戏语言设为简体中文，再进入世界。
 
@@ -76,17 +76,18 @@
 |  26   | [房屋建造][m26]     | House Builder                  | Overtales Studio                     |        315 |
 |  27   | [工具与玩具][m27]   | Tools & Toys                   | Soul Studios                         |        260 |
 |  28   | [AI 玩家][m28]      | AI Players 1.1.1-rc.0          | Gamemode One                         |        228 |
-|  29   | [作物与农场][m29]   | Crops & Farms                  | Some Game Studios                    |        131 |
-|  30   | [呱呱][m30]         | Ribbits 1.0.4                  | Refresh Studios                      |        114 |
-|  31   | [家具建造器][m31]   | Furniture Builder 3.0 / 1.0.21 | Lofi Girl                            |         90 |
-|  32   | [更多村庄][m32]     | More Villages                  | Dodo Studios                         |         88 |
-|  33   | [便携基地][m33]     | Portable Bases                 | Mana Labs                            |         24 |
-|       | **合计**            | **33 个模组**                  |                                      | **52,819** |
+|  29   | [物理增强][m34]     | Physics Pro 1.0                | Team Workbench                       |        189 |
+|  30   | [作物与农场][m29]   | Crops & Farms                  | Some Game Studios                    |        131 |
+|  31   | [呱呱][m30]         | Ribbits 1.0.4                  | Refresh Studios                      |        114 |
+|  32   | [家具建造器][m31]   | Furniture Builder 3.0 / 1.0.21 | Lofi Girl                            |         90 |
+|  33   | [更多村庄][m32]     | More Villages                  | Dodo Studios                         |         88 |
+|  34   | [便携基地][m33]     | Portable Bases                 | Mana Labs                            |         24 |
+|       | **合计**            | **34 个模组**                  |                                      | **53,008** |
 
 ### 收录说明
 
 - 清单以实际玩法文本为主。主要涉及设置、视听选项、更新日志或零星名称的项目未计入统计，因此译文目录中的文件数多于清单中的模组数。
-- 本次核对了 23 个市场原包，另有 10 个尚未核实。仅将已确认原包自带简体中文且译文经过修订的模组标为**修正精翻版**。
+- 本次核对了 24 个市场原包，另有 10 个尚未核实。仅将已确认原包自带简体中文且译文经过修订的模组标为**修正精翻版**。
 
 [m1]: translated/villager_news.zh_CN.lang
 [m2]: translated/plenty_of_blocks.zh_CN.lang
@@ -121,3 +122,4 @@
 [m31]: translated/furniture_builder.zh_CN.lang
 [m32]: translated/more_villages.zh_CN.lang
 [m33]: translated/portable_bases.zh_CN.lang
+[m34]: translated/physics_pro.zh_CN.lang
