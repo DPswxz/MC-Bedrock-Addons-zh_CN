@@ -1,10 +1,10 @@
 # Minecraft 基岩版附加包简体中文汉化
 
-**Localization_zh_CN v2.3.14** · 收录 **34** 个模组 · 累计 **53,008** 条词条
+**Localization_zh_CN v2.3.15** · 收录 **35** 个模组 · 累计 **54,076** 条词条
 
 这里收录了物品和生物名称、任务提示、角色对白、字幕与游戏指南。译文沿用 Minecraft 简体中文版的常用术语，也会根据角色口吻和游戏场景调整表达。
 
-[**下载汉化包 v2.3.14（.mcpack）**](https://github.com/DPswxz/MC-Bedrock-Addons-zh_CN/releases/download/v2.3.14/Localization_zh_CN_v2.3.14.mcpack) · [全部版本](https://github.com/DPswxz/MC-Bedrock-Addons-zh_CN/releases) · [翻译说明](#翻译说明) · [支持模组](#支持模组)
+[**下载汉化包 v2.3.15（.mcpack）**](https://github.com/DPswxz/MC-Bedrock-Addons-zh_CN/releases/download/v2.3.15/Localization_zh_CN_v2.3.15.mcpack) · [全部版本](https://github.com/DPswxz/MC-Bedrock-Addons-zh_CN/releases) · [翻译说明](#翻译说明) · [支持模组](#支持模组)
 
 ## 翻译说明
 
@@ -27,7 +27,7 @@
 
 ## 安装与使用
 
-1. 下载上方的 `Localization_zh_CN_v2.3.14.mcpack`，用 Minecraft 基岩版打开，等待导入完成。
+1. 下载上方的 `Localization_zh_CN_v2.3.15.mcpack`，用 Minecraft 基岩版打开，等待导入完成。
 2. 打开世界设置，在“资源包”中激活 `Localization_zh_CN`，将它移到对应模组的资源包上方。
 3. 确认已启用原模组，将游戏语言设为简体中文，再进入世界。
 
@@ -60,34 +60,35 @@
 |  10   | [更好的基岩版][m10] | Better on Bedrock v1.2.2       | FoxyStar Studios                     |      1,216 |
 |  11   | [文明][m11]         | Civilizations                  | Mythicus Studios                     |      1,169 |
 |  12   | [华丽家具][m12]     | Fabulous Furniture             | A30x1                                |      1,082 |
-|  13   | [武器与工具][m13]   | Weapons + Tools                | Mythicus Studios                     |      1,058 |
-|  14   | [农业][m14]         | Farming                        | Podcrash                             |      1,039 |
-|  15   | [动态光源][m15]     | DYNAMIC LIGHT                  | XP GAMES                             |        976 |
-|  16   | [实用工具集][m16]   | Essentials                     | Unlinked                             |        954 |
-|  17   | [高级机械][m17]     | Advanced Machines 4.1          | Wonder Studios                       |        951 |
-|  18   | [村庄与城市][m18]   | Village Cities                 | Float Studios                        |        754 |
-|  19   | [更好的结构][m19]   | Better Structures 2.1          | BLOCKLAB Studios                     |        667 |
-|  20   | [龙][m20]           | DRAGONS Add-On 1.0.28          | Shapescape                           |        634 |
-|  21   | [简易红石][m21]     | Easy Redstone                  | Overtales Studio                     |        530 |
-|  22   | [毛茸茸变身][m22]   | Fur Craft 3.0                  | Float Studios                        |        525 |
-|  23   | [经典载具][m23]     | Vanilla Vehicles               | Blockworks                           |        401 |
-|  24   | [别致家具][m24]     | Another Furniture              | Starfish Studios                     |        387 |
-|  25   | [庆典美食][m25]     | Celebration Food               | Overtales Studio                     |        321 |
-|  26   | [房屋建造][m26]     | House Builder                  | Overtales Studio                     |        315 |
-|  27   | [工具与玩具][m27]   | Tools & Toys                   | Soul Studios                         |        260 |
-|  28   | [AI 玩家][m28]      | AI Players 1.1.1-rc.0          | Gamemode One                         |        228 |
-|  29   | [物理增强][m34]     | Physics Pro 1.0                | Team Workbench                       |        189 |
-|  30   | [作物与农场][m29]   | Crops & Farms                  | Some Game Studios                    |        131 |
-|  31   | [呱呱][m30]         | Ribbits 1.0.4                  | Refresh Studios                      |        114 |
-|  32   | [家具建造器][m31]   | Furniture Builder 3.0 / 1.0.21 | Lofi Girl                            |         90 |
-|  33   | [更多村庄][m32]     | More Villages                  | Dodo Studios                         |         88 |
-|  34   | [便携基地][m33]     | Portable Bases                 | Mana Labs                            |         24 |
-|       | **合计**            | **34 个模组**                  |                                      | **53,008** |
+|  13   | [魔法咒语][m35]     | Magic Spells 1.0.27            | Cyclone                              |      1,068 |
+|  14   | [武器与工具][m13]   | Weapons + Tools                | Mythicus Studios                     |      1,058 |
+|  15   | [农业][m14]         | Farming                        | Podcrash                             |      1,039 |
+|  16   | [动态光源][m15]     | DYNAMIC LIGHT                  | XP GAMES                             |        976 |
+|  17   | [实用工具集][m16]   | Essentials                     | Unlinked                             |        954 |
+|  18   | [高级机械][m17]     | Advanced Machines 4.1          | Wonder Studios                       |        951 |
+|  19   | [村庄与城市][m18]   | Village Cities                 | Float Studios                        |        754 |
+|  20   | [更好的结构][m19]   | Better Structures 2.1          | BLOCKLAB Studios                     |        667 |
+|  21   | [龙][m20]           | DRAGONS Add-On 1.0.28          | Shapescape                           |        634 |
+|  22   | [简易红石][m21]     | Easy Redstone                  | Overtales Studio                     |        530 |
+|  23   | [毛茸茸变身][m22]   | Fur Craft 3.0                  | Float Studios                        |        525 |
+|  24   | [经典载具][m23]     | Vanilla Vehicles               | Blockworks                           |        401 |
+|  25   | [别致家具][m24]     | Another Furniture              | Starfish Studios                     |        387 |
+|  26   | [庆典美食][m25]     | Celebration Food               | Overtales Studio                     |        321 |
+|  27   | [房屋建造][m26]     | House Builder                  | Overtales Studio                     |        315 |
+|  28   | [工具与玩具][m27]   | Tools & Toys                   | Soul Studios                         |        260 |
+|  29   | [AI 玩家][m28]      | AI Players 1.1.1-rc.0          | Gamemode One                         |        228 |
+|  30   | [物理增强][m34]     | Physics Pro 1.0                | Team Workbench                       |        189 |
+|  31   | [作物与农场][m29]   | Crops & Farms                  | Some Game Studios                    |        131 |
+|  32   | [呱呱][m30]         | Ribbits 1.0.4                  | Refresh Studios                      |        114 |
+|  33   | [家具建造器][m31]   | Furniture Builder 3.0 / 1.0.21 | Lofi Girl                            |         90 |
+|  34   | [更多村庄][m32]     | More Villages                  | Dodo Studios                         |         88 |
+|  35   | [便携基地][m33]     | Portable Bases                 | Mana Labs                            |         24 |
+|       | **合计**            | **35 个模组**                  |                                      | **54,076** |
 
 ### 收录说明
 
 - 清单以实际玩法文本为主。主要涉及设置、视听选项、更新日志或零星名称的项目未计入统计，因此译文目录中的文件数多于清单中的模组数。
-- 本次核对了 24 个市场原包，另有 10 个尚未核实。仅将已确认原包自带简体中文且译文经过修订的模组标为**修正精翻版**。
+- 本次核对了 25 个市场原包，另有 10 个尚未核实。仅将已确认原包自带简体中文且译文经过修订的模组标为**修正精翻版**。
 
 [m1]: translated/villager_news.zh_CN.lang
 [m2]: translated/plenty_of_blocks.zh_CN.lang
@@ -123,3 +124,4 @@
 [m32]: translated/more_villages.zh_CN.lang
 [m33]: translated/portable_bases.zh_CN.lang
 [m34]: translated/physics_pro.zh_CN.lang
+[m35]: translated/magic_spells.zh_CN.lang
